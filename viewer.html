@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>RE/MAX logos</title>
+<style>
+  body{margin:0;background:#8a8a8a;font-family:monospace;padding:16px}
+  .row{margin-bottom:14px;background:#fff;box-shadow:0 0 0 1px #0003}
+  .lbl{background:#111;color:#fff;font-size:13px;padding:4px 8px}
+  canvas{display:block;width:100%;height:auto}
+  /* checkerboard to reveal transparency */
+  .cb{background-image:linear-gradient(45deg,#ccc 25%,transparent 25%),linear-gradient(-45deg,#ccc 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ccc 75%),linear-gradient(-45deg,transparent 75%,#ccc 75%);background-size:20px 20px;background-position:0 0,0 10px,10px -10px,-10px 0}
+</style>
+</head>
+<body>
+<div id="status" class="lbl">loading…</div>
+<div id="grid"></div>
+<script type="module">
+import * as pdfjs from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+const status = document.getElementById('status');
+const grid = document.getElementById('grid');
+(async () => {
+  try {
+    const res = await fetch('../uploads/REMAX_OPERATION.pdf');
+    const buf = new Uint8Array(await res.arrayBuffer());
+    const doc = await pdfjs.getDocument({data:buf, disableFontFace:true, isEvalSupported:false, standardFontDataUrl:'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/standard_fonts/'}).promise;
+    window.__pdf = doc;
+    for (let i=1;i<=doc.numPages;i++){
+      const page = await doc.getPage(i);
+      const vp = page.getViewport({scale:0.55});
+      const wrap = document.createElement('div'); wrap.className='row cb';
+      const lbl = document.createElement('div'); lbl.className='lbl'; lbl.textContent='PAGE '+i+' — '+Math.round(vp.width)+'×'+Math.round(vp.height);
+      const c = document.createElement('canvas'); c.width=Math.ceil(vp.width); c.height=Math.ceil(vp.height); c.id='pg'+i;
+      wrap.appendChild(lbl); wrap.appendChild(c); grid.appendChild(wrap);
+      await page.render({canvasContext:c.getContext('2d'), viewport:vp}).promise;
+      status.textContent = 'rendered '+i+' / '+doc.numPages;
+    }
+    status.textContent = 'DONE '+doc.numPages+' pages';
+    document.title = 'RENDERED '+doc.numPages;
+  } catch(e){ status.textContent='ERROR: '+e.message; document.title='ERR'; }
+})();
+</script>
+</body>
+</html>

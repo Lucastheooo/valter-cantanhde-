@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style data-omelette-print-defaults>
+@media print {
+  @page { margin: 0.5in; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid; }
+  figure, table, pre, blockquote, img, svg, tr, [class~="card" i] { break-inside: avoid; }
+  img, svg { max-width: 100%; }
+  p { orphans: 3; widows: 3; }
+}
+</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  body{margin:0;background:#0E0F11;color:#E4E3DF;font-family:'Archivo',system-ui,sans-serif}
+  img{display:block;max-width:100%}
+  ::selection{background:#7C0017;color:#F3E2B0}
+  @keyframes vcRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+  @keyframes vcBeam{from{opacity:0}to{opacity:1}}
+</style>
+</helmet>
+<main style="position:relative;width:100%;overflow-x:clip;background:#0E0F11;">
+
+  <div style="position:fixed;inset:0;z-index:9;pointer-events:none;opacity:.34;mix-blend-mode:overlay;background-image:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E&quot;);"></div>
+
+  <section data-screen-label="Capa · Concreto Sagrado" style="position:relative;min-height:100vh;display:flex;flex-direction:column;padding:clamp(22px,3.4vw,44px) clamp(22px,5vw,74px);background:#111214;color:#E7E5DF;overflow:hidden;">
+    <img src="assets/palestra-mic.png" alt="Valter Cantanhede ao microfone, esculpido pela luz sobre fundo escuro" style="position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:56% 32%;filter:contrast(1.2) brightness(.8) saturate(.68);">
+    <div style="position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,13,15,.72) 0%,rgba(12,13,15,.32) 26%,rgba(12,13,15,.72) 74%,rgba(12,13,15,.98) 100%),linear-gradient(90deg,rgba(12,13,15,.92) 0%,rgba(12,13,15,.34) 46%,rgba(12,13,15,.66) 100%);"></div>
+    <div style="position:absolute;inset:0;z-index:1;mix-blend-mode:screen;background:linear-gradient(122deg,rgba(243,226,176,.20) 0%,rgba(243,226,176,.05) 30%,transparent 52%);animation:vcBeam 2.2s ease both;"></div>
+
+    <header style="position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;gap:24px;">
+      <div style="display:flex;align-items:center;gap:13px;">
+        <svg viewBox="0 0 100 100" width="30" height="30" role="img" aria-label="Monograma Cantanhede" style="flex:none;">
+          <rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#E7C77E" style="filter:drop-shadow(0 0 5px rgba(231,199,126,.75))"></rect>
+        </svg>
+        <div style="font:700 12px/1.14 'Archivo';letter-spacing:.16em;text-transform:uppercase;">Valter<br>Cantanhede</div>
+      </div>
+      <div style="text-align:right;font:500 11px/1.7 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(231,229,223,.66);">Manual da marca · Nº 02<br>Identidade × RE/MAX Operation</div>
+    </header>
+
+    <div style="position:absolute;right:clamp(13px,1.8vw,24px);top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.44em;text-transform:uppercase;color:rgba(231,199,126,.6);z-index:2;">Concreto Sagrado</div>
+
+    <sc-if value="{{ gridMarks }}" hint-placeholder-val="{{ true }}">
+      <div style="position:absolute;z-index:2;left:clamp(22px,5vw,74px);top:clamp(96px,13vh,164px);font:500 10px/1.55 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(231,229,223,.42);">＋ 00°<br>o escuro</div>
+    </sc-if>
+
+    <div style="position:relative;z-index:2;margin-top:auto;animation:vcRise 1s cubic-bezier(.2,.7,.2,1) both;">
+      <div style="font:500 clamp(11px,1vw,13px)/1 'IBM Plex Mono',monospace;letter-spacing:.36em;text-transform:uppercase;color:#E7C77E;margin-bottom:clamp(16px,2.2vw,26px);">Do precipício à prosperidade</div>
+      <h1 style="margin:0;font:400 clamp(3.6rem,13vw,12rem)/.82 'Anton',sans-serif;letter-spacing:.005em;text-transform:uppercase;color:#EDEBE4;text-shadow:0 2px 0 rgba(0,0,0,.35);">Valter<br>Cantanhede</h1>
+      <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:clamp(22px,2.8vw,36px);">
+        <span style="font:600 clamp(13px,1.4vw,17px)/1 'Archivo';letter-spacing:.14em;text-transform:uppercase;color:#E7E5DF;">Fé pra andar, método pra chegar</span>
+        <span style="width:8px;height:8px;background:#7C0017;flex:none;"></span>
+        <span style="font:italic 500 clamp(13px,1.4vw,17px)/1 'Archivo';color:#E7C77E;">Qual é a sua vaquinha?</span>
+      </div>
+      <div style="margin-top:clamp(26px,3vw,40px);font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.55);">Role para viver a virada ↓</div>
+    </div>
+  </section>
+
+  <section data-screen-label="§01 Essência &amp; Propósito" style="position:relative;background:#1B1E22;color:#E4E3DF;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.015) 0 1px,transparent 1px 86px);">
+    <div style="position:absolute;top:clamp(30px,4vw,70px);right:clamp(10px,4vw,60px);font:400 clamp(9rem,26vw,24rem)/.7 'Anton',sans-serif;color:rgba(231,229,223,.035);pointer-events:none;z-index:0;">01</div>
+    <div style="max-width:1240px;margin:0 auto;position:relative;z-index:1;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(40px,4.8vw,72px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 01</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.32),rgba(231,229,223,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.55);">Essência &amp; Propósito</span>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(20px,2.4vw,32px);">Propósito</span>
+      <p style="margin:0 0 clamp(28px,3.2vw,44px);max-width:24ch;font:700 clamp(1.9rem,4.4vw,3.4rem)/1.08 'Archivo';letter-spacing:-.02em;color:#EDEBE4;">Ajudar corretores a largar a vaquinha do comodismo e descobrir do que são capazes — com fé pra andar e método pra chegar.</p>
+      <p style="margin:0 0 clamp(56px,7vw,100px);max-width:40ch;font:italic 500 clamp(1.3rem,2vw,1.7rem)/1.36 'Archivo';color:#E7C77E;">Porque alguém acreditou em mim quando eu mais precisei, e eu virei.</p>
+
+      <div style="height:2px;background:rgba(231,229,223,.16);margin-bottom:clamp(44px,5vw,72px);"></div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(36px,5vw,80px);margin-bottom:clamp(56px,7vw,100px);">
+        <div>
+          <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:#9B1B1E;margin-bottom:18px;">Missão</span>
+          <p style="margin:0;font:500 clamp(1.25rem,1.9vw,1.6rem)/1.36 'Archivo';letter-spacing:-.01em;color:#DEDDD8;">Tirar corretores do caos e do "dá pra sobreviver", e levá-los à previsibilidade e à prosperidade — com método, rotina e fé.</p>
+        </div>
+        <div>
+          <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:#9B1B1E;margin-bottom:18px;">Visão</span>
+          <p style="margin:0;font:500 clamp(1.25rem,1.9vw,1.6rem)/1.36 'Archivo';letter-spacing:-.01em;color:#DEDDD8;">Ser o nome em quem o corretor confia quando decide parar de sobreviver e começar a crescer de verdade.</p>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(22px,2.6vw,34px);">Valores · 05</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:rgba(231,229,223,.16);border:1px solid rgba(231,229,223,.16);">
+        <div style="background:#1B1E22;padding:clamp(24px,2.6vw,34px);"><span style="font:400 clamp(1.8rem,3vw,2.6rem)/1 'Anton',sans-serif;color:rgba(231,199,126,.55);">01</span><p style="margin:10px 0 6px;font:800 1.2rem/1.1 'Archivo';color:#EDEBE4;">Fé</p><p style="margin:0;font:500 .92rem/1.4 'Archivo';color:#9A9C9D;">Acreditar que vai dar certo, e andar por isso.</p></div>
+        <div style="background:#1B1E22;padding:clamp(24px,2.6vw,34px);"><span style="font:400 clamp(1.8rem,3vw,2.6rem)/1 'Anton',sans-serif;color:rgba(231,229,223,.12);">02</span><p style="margin:10px 0 0;font:800 1.2rem/1.16 'Archivo';color:#EDEBE4;">Verdade antes de venda</p></div>
+        <div style="background:#1B1E22;padding:clamp(24px,2.6vw,34px);"><span style="font:400 clamp(1.8rem,3vw,2.6rem)/1 'Anton',sans-serif;color:rgba(231,229,223,.12);">03</span><p style="margin:10px 0 0;font:800 1.2rem/1.16 'Archivo';color:#EDEBE4;">Caminho, não atalho</p></div>
+        <div style="background:#1B1E22;padding:clamp(24px,2.6vw,34px);"><span style="font:400 clamp(1.8rem,3vw,2.6rem)/1 'Anton',sans-serif;color:rgba(231,229,223,.12);">04</span><p style="margin:10px 0 0;font:800 1.2rem/1.16 'Archivo';color:#EDEBE4;">Coragem de largar a vaquinha</p></div>
+        <div style="background:#1B1E22;padding:clamp(24px,2.6vw,34px);"><span style="font:400 clamp(1.8rem,3vw,2.6rem)/1 'Anton',sans-serif;color:rgba(231,229,223,.12);">05</span><p style="margin:10px 0 0;font:800 1.2rem/1.16 'Archivo';color:#EDEBE4;">Dignidade e generosidade</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§02 Posicionamento" style="position:relative;background:#161819;color:#E4E3DF;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.013) 0 1px,transparent 1px 86px);">
+    <div style="position:absolute;top:clamp(30px,4vw,70px);right:clamp(10px,4vw,60px);font:400 clamp(9rem,26vw,24rem)/.7 'Anton',sans-serif;color:rgba(231,229,223,.03);pointer-events:none;">02</div>
+    <div style="max-width:1240px;margin:0 auto;position:relative;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(44px,5.2vw,76px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 02</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.32),rgba(231,229,223,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.55);">Posicionamento</span>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(20px,2.4vw,32px);">Essência</span>
+      <p style="margin:0 0 clamp(58px,7.5vw,110px);max-width:22ch;font:700 clamp(2rem,4.8vw,3.7rem)/1.08 'Archivo';letter-spacing:-.022em;color:#EDEBE4;">Valter perdeu tudo, <span style="color:#E7C77E;">confiou</span>, e descobriu do que era capaz — hoje ajuda corretores a fazer o mesmo.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:rgba(231,229,223,.16);border:1px solid rgba(231,229,223,.16);margin-bottom:clamp(64px,8vw,120px);">
+        <div style="background:#202428;padding:clamp(32px,4vw,56px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(18px,2vw,28px);">Frase oficial</span>
+          <p style="margin:0;font:400 clamp(1.7rem,3.4vw,2.9rem)/.98 'Anton',sans-serif;letter-spacing:.01em;text-transform:uppercase;color:#EDEBE4;">Fé pra andar,<br>método pra chegar.</p>
+        </div>
+        <div style="background:#7C0017;color:#F3E7D6;padding:clamp(32px,4vw,56px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(243,231,214,.62);margin-bottom:clamp(18px,2vw,28px);">Assinatura da marca</span>
+          <p style="margin:0;font:italic 500 clamp(1.9rem,3.8vw,3rem)/1.06 'Archivo';">Qual é a sua vaquinha?</p>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(24px,2.8vw,36px);">Os dois inimigos</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(18px,2vw,28px);">
+        <div style="border:1px solid rgba(231,229,223,.2);padding:clamp(28px,3.4vw,48px);">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(18px,2.2vw,28px);">
+            <span style="font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.42);">Inimigo 01</span>
+            <span style="font:400 22px/1 'Archivo';color:#9B1B1E;">✕</span>
+          </div>
+          <p style="margin:0 0 14px;font:400 clamp(2rem,4vw,3.1rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#DEDDD8;">Mundo Neymar</p>
+          <p style="margin:0;font:500 1.05rem/1.4 'Archivo';color:#8E9092;">Riqueza fácil, atalho.</p>
+        </div>
+        <div style="border:1px solid rgba(231,229,223,.2);padding:clamp(28px,3.4vw,48px);">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:clamp(18px,2.2vw,28px);">
+            <span style="font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.42);">Inimigo 02</span>
+            <span style="font:400 22px/1 'Archivo';color:#9B1B1E;">✕</span>
+          </div>
+          <p style="margin:0 0 14px;font:400 clamp(2rem,4vw,3.1rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#DEDDD8;">O comodismo</p>
+          <p style="margin:0;font:500 1.05rem/1.4 'Archivo';color:#8E9092;">A vaquinha que alimenta e prende.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§03 Manifesto — o precipício" style="position:relative;background:#0A0B0C;color:#CFCEC9;padding:clamp(80px,9vw,170px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="position:absolute;top:-8%;left:26%;width:15%;height:130%;transform:rotate(9deg);background:linear-gradient(180deg,rgba(243,226,176,.16) 0%,rgba(243,226,176,.03) 55%,transparent 100%);filter:blur(26px);mix-blend-mode:screen;pointer-events:none;"></div>
+    <div style="max-width:1240px;margin:0 auto;position:relative;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(46px,5.4vw,80px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 03</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.28),rgba(231,229,223,.04));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.5);">Manifesto</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(40px,5vw,84px);align-items:start;">
+        <div style="max-width:58ch;">
+          <p style="margin:0 0 clamp(30px,3.4vw,48px);font:500 clamp(1.5rem,2.8vw,2.15rem)/1.28 'Archivo';letter-spacing:-.01em;color:#E7C77E;">Tem uma parábola que eu levo pra vida.</p>
+          <p style="margin:0 0 clamp(28px,3.2vw,44px);font:400 clamp(1.1rem,1.5vw,1.3rem)/1.66 'Archivo';color:#B7B6B1;">Um mestre e seu discípulo passam por uma família muito pobre, que vivia do leite de uma única vaquinha magra. Antes de ir embora, o mestre manda o discípulo empurrar a vaca no precipício. Anos depois, o discípulo volta com peso na consciência, achando que ia encontrar a miséria — e encontra uma casa próspera, uma horta, crianças bem. Sem a vaca pra depender, aquela família foi obrigada a descobrir tudo o que era capaz de fazer.</p>
+          <p style="margin:clamp(40px,4.4vw,60px) 0;font:400 clamp(2.2rem,5vw,3.6rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Eu já fui aquela família.</p>
+          <p style="margin:0 0 clamp(28px,3vw,40px);font:400 clamp(1.1rem,1.5vw,1.3rem)/1.66 'Archivo';color:#B7B6B1;">A minha vaquinha caiu no precipício no dia em que eu perdi tudo. Fiquei sem chão, morando de favor, sem saber pra onde ir. Mas eu nunca deixei de acreditar que ia dar certo. <span style="color:#E7C77E;">Fé pra andar mesmo no escuro.</span> E foi ali, sem ter em que me segurar, que eu descobri que era capaz de muito mais do que a minha vaquinha me deixava ser.</p>
+          <p style="margin:0;font:400 clamp(1.1rem,1.5vw,1.3rem)/1.66 'Archivo';color:#B7B6B1;">Hoje eu não vendo sonho, nem prometo atalho. Eu ofereço o que me faltou naquele tempo: <span style="color:#EDEBE4;font-weight:600;">fé pra andar e método pra chegar.</span></p>
+        </div>
+
+        <figure style="margin:0;position:relative;">
+          <div style="position:relative;aspect-ratio:3/4;overflow:hidden;border:1px solid rgba(231,229,223,.12);">
+            <img src="assets/windowsill-focus.png" alt="Valter concentrado, esculpido pela luz lateral, emergindo da sombra" style="width:100%;height:100%;object-fit:cover;object-position:40% center;filter:contrast(1.28) brightness(.72) saturate(.6);">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,12,.35) 0%,rgba(10,11,12,.05) 34%,rgba(10,11,12,.82) 100%);"></div>
+          </div>
+          <figcaption style="margin-top:16px;font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(231,229,223,.5);">Fé pra andar — mesmo no escuro.</figcaption>
+        </figure>
+      </div>
+
+      <div style="position:relative;margin-top:clamp(70px,9vw,140px);padding-top:clamp(44px,5vw,74px);border-top:1px solid rgba(231,229,223,.16);text-align:center;">
+        <div style="position:absolute;left:50%;top:20%;width:80%;height:120%;transform:translateX(-50%);background:radial-gradient(58% 74% at 50% 42%,rgba(243,226,176,.16),transparent 70%);pointer-events:none;"></div>
+        <p style="position:relative;margin:0 0 clamp(16px,1.8vw,26px);font:500 clamp(1rem,1.4vw,1.25rem)/1.3 'Archivo';letter-spacing:.02em;color:rgba(231,229,223,.6);">Então eu te pergunto, de verdade:</p>
+        <p style="position:relative;margin:0;font:400 clamp(2.8rem,10vw,8rem)/.9 'Anton',sans-serif;text-transform:uppercase;color:#F1E1B2;text-shadow:0 0 40px rgba(243,226,176,.28);">Qual é a sua vaquinha?</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§04 Arquétipo &amp; Personalidade" style="position:relative;background:#1F2226;color:#E4E3DF;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.014) 0 1px,transparent 1px 86px);">
+    <div style="position:absolute;top:clamp(30px,4vw,70px);right:clamp(10px,4vw,60px);font:400 clamp(9rem,26vw,24rem)/.7 'Anton',sans-serif;color:rgba(231,229,223,.035);pointer-events:none;">04</div>
+    <div style="max-width:1240px;margin:0 auto;position:relative;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(46px,5.4vw,80px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 04</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.32),rgba(231,229,223,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.55);">Arquétipo &amp; Personalidade</span>
+      </div>
+
+      <div style="text-align:center;margin-bottom:clamp(56px,7vw,104px);">
+        <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.45);margin-bottom:clamp(18px,2.2vw,30px);">Núcleo</span>
+        <p style="margin:0;font:400 clamp(2.8rem,9vw,7rem)/.92 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Cuidador <span style="color:#9B1B1E;">＋</span> Mago</p>
+        <p style="margin:clamp(16px,1.8vw,24px) 0 0;font:italic 500 clamp(1.15rem,1.7vw,1.5rem)/1.3 'Archivo';color:#E7C77E;">proteger e transformar</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:rgba(231,229,223,.16);border:1px solid rgba(231,229,223,.16);margin-bottom:clamp(60px,7.5vw,110px);">
+        <div style="background:#1F2226;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#9B1B1E;margin-bottom:clamp(14px,1.6vw,22px);">A voz</span>
+          <p style="margin:0 0 10px;font:400 clamp(1.6rem,2.6vw,2.1rem)/.96 'Anton',sans-serif;text-transform:uppercase;color:#DEDDD8;">Cara comum</p>
+          <p style="margin:0;font:500 1rem/1.4 'Archivo';color:#9A9C9D;">Pé no chão.</p>
+        </div>
+        <div style="background:#1F2226;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#9B1B1E;margin-bottom:clamp(14px,1.6vw,22px);">A origem</span>
+          <p style="margin:0 0 10px;font:400 clamp(1.6rem,2.6vw,2.1rem)/.96 'Anton',sans-serif;text-transform:uppercase;color:#DEDDD8;">Herói</p>
+          <p style="margin:0;font:500 1rem/1.4 'Archivo';color:#9A9C9D;">A queda e a virada.</p>
+        </div>
+        <div style="background:#1F2226;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#9B1B1E;margin-bottom:clamp(14px,1.6vw,22px);">A sabedoria</span>
+          <p style="margin:0 0 10px;font:400 clamp(1.6rem,2.6vw,2.1rem)/.96 'Anton',sans-serif;text-transform:uppercase;color:#DEDDD8;">Sábio</p>
+          <p style="margin:0;font:500 1rem/1.4 'Archivo';color:#9A9C9D;">Ensina por parábola e por fé.</p>
+        </div>
+      </div>
+
+      <div style="max-width:56ch;">
+        <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(18px,2vw,26px);">Em uma frase</span>
+        <p style="margin:0 0 clamp(22px,2.6vw,34px);font:700 clamp(1.5rem,2.8vw,2.3rem)/1.24 'Archivo';letter-spacing:-.015em;color:#EDEBE4;">O homem de fé que fala a verdade porque acredita no seu potencial.</p>
+        <p style="margin:0;font:600 12px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#E7C77E;">Nem guru que promete fácil, nem coitado que pede pena.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§05 Tom de voz" style="position:relative;background:#2A2E33;color:#E4E3DF;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;position:relative;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(44px,5.2vw,76px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 05</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.32),rgba(231,229,223,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.55);">Tom de voz</span>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(22px,2.6vw,34px);">Pilares</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:rgba(231,229,223,.16);border:1px solid rgba(231,229,223,.16);margin-bottom:clamp(56px,7vw,104px);">
+        <div style="background:#2A2E33;padding:clamp(24px,2.6vw,36px);"><span style="font:600 11px/1 'IBM Plex Mono',monospace;color:rgba(231,229,223,.4);">01</span><p style="margin:14px 0 0;font:400 clamp(1.7rem,3vw,2.3rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">De fé</p></div>
+        <div style="background:#2A2E33;padding:clamp(24px,2.6vw,36px);"><span style="font:600 11px/1 'IBM Plex Mono',monospace;color:rgba(231,229,223,.4);">02</span><p style="margin:14px 0 0;font:400 clamp(1.7rem,3vw,2.3rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Verdadeiro</p></div>
+        <div style="background:#2A2E33;padding:clamp(24px,2.6vw,36px);"><span style="font:600 11px/1 'IBM Plex Mono',monospace;color:rgba(231,229,223,.4);">03</span><p style="margin:14px 0 0;font:400 clamp(1.7rem,3vw,2.3rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Caloroso</p></div>
+        <div style="background:#2A2E33;padding:clamp(24px,2.6vw,36px);"><span style="font:600 11px/1 'IBM Plex Mono',monospace;color:rgba(231,229,223,.4);">04</span><p style="margin:14px 0 0;font:400 clamp(1.7rem,3vw,2.3rem)/.94 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Provocador com amor</p></div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(18px,2vw,28px);margin-bottom:clamp(56px,7vw,104px);">
+        <div style="background:#33383E;border:1px solid rgba(231,229,223,.12);padding:clamp(28px,3vw,44px);">
+          <span style="display:inline-block;font:700 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#E7C77E;margin-bottom:clamp(20px,2.4vw,30px);">Faça ✓</span>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:clamp(15px,1.8vw,22px);">
+            <li style="display:flex;gap:14px;font:500 1.05rem/1.42 'Archivo';color:#DEDDD8;"><span style="color:#E7C77E;flex:none;">→</span>Falar por história e por imagem (a vaquinha, o precipício, a virada).</li>
+            <li style="display:flex;gap:14px;font:500 1.05rem/1.42 'Archivo';color:#DEDDD8;"><span style="color:#E7C77E;flex:none;">→</span>Deixar a fé aparecer natural — acreditar que vai dar certo é quem ele é.</li>
+            <li style="display:flex;gap:14px;font:500 1.05rem/1.42 'Archivo';color:#DEDDD8;"><span style="color:#E7C77E;flex:none;">→</span>Provocar o comodismo com amor: cutucar sem humilhar.</li>
+            <li style="display:flex;gap:14px;font:500 1.05rem/1.42 'Archivo';color:#DEDDD8;"><span style="color:#E7C77E;flex:none;">→</span>Falar em primeira pessoa, simples, com esperança e firmeza.</li>
+            <li style="display:flex;gap:14px;font:500 1.05rem/1.42 'Archivo';color:#DEDDD8;"><span style="color:#E7C77E;flex:none;">→</span>Falar <em>com</em> o corretor, do mesmo aperto — nunca de cima.</li>
+          </ul>
+        </div>
+        <div style="background:#141618;border:1px solid rgba(231,229,223,.1);padding:clamp(28px,3vw,44px);">
+          <span style="display:inline-block;font:700 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#9B1B1E;margin-bottom:clamp(20px,2.4vw,30px);">Não faça ✕</span>
+          <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:clamp(18px,2vw,24px);">
+            <li style="font:400 1rem/1.5 'Archivo';color:#9A9C9D;"><strong style="font:800 1.02rem/1.3 'Archivo';color:#DEDDD8;display:block;margin-bottom:5px;">Apelar pra pena.</strong>Sem sofrimento exposto, sem "tadinho de mim", sem a cena crua do leite como gancho. A força é a fé e a virada, não a dor.</li>
+            <li style="font:400 1rem/1.5 'Archivo';color:#9A9C9D;"><strong style="font:800 1.02rem/1.3 'Archivo';color:#DEDDD8;display:block;margin-bottom:5px;">Autenticidade performada.</strong>Sem tríade de publicitário, sem inversão esperta, sem frase bonita demais pra ser verdade. Frase curta, palavra simples.</li>
+            <li style="font:400 1rem/1.5 'Archivo';color:#9A9C9D;"><strong style="font:800 1.02rem/1.3 'Archivo';color:#DEDDD8;display:block;margin-bottom:5px;">Ostentar e pregar de cima.</strong>Prometer riqueza fácil, ostentar, pregar de cima, jargão de coach/marketing.</li>
+          </ul>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(20px,2.4vw,30px);">Glossário — usamos / evitamos</span>
+      <div style="border:1px solid rgba(231,229,223,.18);">
+        <div style="display:grid;grid-template-columns:1fr 1fr;background:rgba(231,229,223,.18);gap:1px;">
+          <div style="background:#2A2E33;padding:clamp(12px,1.4vw,18px) clamp(18px,2vw,26px);font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#E7C77E;">Usamos</div>
+          <div style="background:#2A2E33;padding:clamp(12px,1.4vw,18px) clamp(18px,2vw,26px);font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:rgba(231,229,223,.45);">Evitamos</div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;background:rgba(231,229,223,.14);gap:1px;">
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:700 clamp(1rem,1.4vw,1.2rem)/1.3 'Archivo';color:#EDEBE4;">fé, confiar, vai dar certo</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:400 clamp(1rem,1.4vw,1.15rem)/1.3 'Archivo';color:#86888A;text-decoration:line-through;text-decoration-color:rgba(155,27,30,.6);">motivação, mindset</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:700 clamp(1rem,1.4vw,1.2rem)/1.3 'Archivo';color:#EDEBE4;">vaquinha, precipício, comodismo</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:400 clamp(1rem,1.4vw,1.15rem)/1.3 'Archivo';color:#86888A;text-decoration:line-through;text-decoration-color:rgba(155,27,30,.6);">"tadinho", pena, sofrimento exposto</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:700 clamp(1rem,1.4vw,1.2rem)/1.3 'Archivo';color:#EDEBE4;">caminho, método, previsibilidade</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:400 clamp(1rem,1.4vw,1.15rem)/1.3 'Archivo';color:#86888A;text-decoration:line-through;text-decoration-color:rgba(155,27,30,.6);">fórmula mágica, atalho, segredo</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:700 clamp(1rem,1.4vw,1.2rem)/1.3 'Archivo';color:#EDEBE4;">largar a muleta, prosperar</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:400 clamp(1rem,1.4vw,1.15rem)/1.3 'Archivo';color:#86888A;text-decoration:line-through;text-decoration-color:rgba(155,27,30,.6);">liberdade financeira (clichê)</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:700 clamp(1rem,1.4vw,1.2rem)/1.3 'Archivo';color:#EDEBE4;">minha gente, andar junto</div>
+          <div style="background:#2A2E33;padding:clamp(14px,1.6vw,20px) clamp(18px,2vw,26px);font:400 clamp(1rem,1.4vw,1.15rem)/1.3 'Archivo';color:#86888A;text-decoration:line-through;text-decoration-color:rgba(155,27,30,.6);">tribo, rede, escala</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§06 Pilares de mensagem" style="position:relative;background:#363B41;color:#EDEBE4;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(26px,3.2vw,44px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 06</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.34),rgba(231,229,223,.08));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.6);">Pilares de mensagem</span>
+      </div>
+
+      <div style="border-bottom:1px solid rgba(231,229,223,.18);">
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,56px);padding:clamp(30px,3.8vw,54px) 0;border-top:1px solid rgba(231,229,223,.18);align-items:start;">
+          <span style="font:400 clamp(2.6rem,5.4vw,4.6rem)/.8 'Anton',sans-serif;color:rgba(231,199,126,.42);">01</span>
+          <div>
+            <p style="margin:0 0 clamp(14px,1.6vw,20px);font:400 clamp(1.3rem,2.2vw,1.9rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Fé pra andar</p>
+            <p style="margin:0;max-width:34ch;font:italic 400 clamp(1.3rem,2.1vw,1.75rem)/1.34 'Archivo';color:#CFCEC9;"><span style="color:#E7C77E;">“</span>Fé não é esperar sentado. É andar acreditando, mesmo sem ver o fim da estrada.<span style="color:#E7C77E;">”</span></p>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,56px);padding:clamp(30px,3.8vw,54px) 0;border-top:1px solid rgba(231,229,223,.18);align-items:start;">
+          <span style="font:400 clamp(2.6rem,5.4vw,4.6rem)/.8 'Anton',sans-serif;color:rgba(231,199,126,.42);">02</span>
+          <div>
+            <p style="margin:0 0 clamp(14px,1.6vw,20px);font:400 clamp(1.3rem,2.2vw,1.9rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Qual é a sua vaquinha?</p>
+            <p style="margin:0;max-width:38ch;font:italic 400 clamp(1.3rem,2.1vw,1.75rem)/1.34 'Archivo';color:#CFCEC9;"><span style="color:#E7C77E;">“</span>Tem corretor que não cresce porque a vaquinha dele ainda dá leite o suficiente pra ele não se mexer.<span style="color:#E7C77E;">”</span></p>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,56px);padding:clamp(30px,3.8vw,54px) 0;border-top:1px solid rgba(231,229,223,.18);align-items:start;">
+          <span style="font:400 clamp(2.6rem,5.4vw,4.6rem)/.8 'Anton',sans-serif;color:rgba(231,199,126,.42);">03</span>
+          <div>
+            <p style="margin:0 0 clamp(14px,1.6vw,20px);font:400 clamp(1.3rem,2.2vw,1.9rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Método pra chegar</p>
+            <p style="margin:0;max-width:36ch;font:italic 400 clamp(1.3rem,2.1vw,1.75rem)/1.34 'Archivo';color:#CFCEC9;"><span style="color:#E7C77E;">“</span>Quem te vende fórmula mágica nunca empurrou vaca nenhuma no precipício.<span style="color:#E7C77E;">”</span></p>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,56px);padding:clamp(30px,3.8vw,54px) 0;border-top:1px solid rgba(231,229,223,.18);align-items:start;">
+          <span style="font:400 clamp(2.6rem,5.4vw,4.6rem)/.8 'Anton',sans-serif;color:rgba(231,199,126,.42);">04</span>
+          <div>
+            <p style="margin:0 0 clamp(14px,1.6vw,20px);font:400 clamp(1.3rem,2.2vw,1.9rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Do sobreviver ao prosperar</p>
+            <p style="margin:0;max-width:34ch;font:italic 400 clamp(1.3rem,2.1vw,1.75rem)/1.34 'Archivo';color:#CFCEC9;"><span style="color:#E7C77E;">“</span>O precipício não foi o meu fim. Foi onde eu descobri do que eu era capaz.<span style="color:#E7C77E;">”</span></p>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,56px);padding:clamp(30px,3.8vw,54px) 0;border-top:1px solid rgba(231,229,223,.18);align-items:start;">
+          <span style="font:400 clamp(2.6rem,5.4vw,4.6rem)/.8 'Anton',sans-serif;color:rgba(231,199,126,.42);">05</span>
+          <div>
+            <p style="margin:0 0 clamp(14px,1.6vw,20px);font:400 clamp(1.3rem,2.2vw,1.9rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Dignidade e propósito</p>
+            <p style="margin:0;max-width:36ch;font:italic 400 clamp(1.3rem,2.1vw,1.75rem)/1.34 'Archivo';color:#CFCEC9;"><span style="color:#E7C77E;">“</span>Eu faço isso pra ser, pra outros, o que a fé foi pra mim no meu pior dia.<span style="color:#E7C77E;">”</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§07 A história — a virada" style="position:relative;background:linear-gradient(180deg,#363B41 0%,#6A6C69 12%,#C6C6C1 30%,#C8C8C3 100%);color:#1A1C1E;padding:0 0 clamp(76px,8.5vw,140px);overflow:hidden;">
+    <figure style="margin:0 0 clamp(48px,6vw,96px);position:relative;">
+      <div style="position:relative;aspect-ratio:16/8;overflow:hidden;">
+        <img src="assets/rooftop-sunset.png" alt="Valter no alto de um edifício ao pôr do sol, a cidade e o mar banhados de luz" style="width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:saturate(1.06) contrast(1.03);">
+        <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,15,17,.82) 0%,rgba(14,15,17,.28) 22%,transparent 46%,rgba(14,15,17,.18) 82%,rgba(14,15,17,.5) 100%);"></div>
+      </div>
+      <div style="position:absolute;top:clamp(22px,3.4vw,44px);left:0;right:0;padding:0 clamp(24px,6vw,110px);">
+        <div style="max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:14px;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#E7C77E;">§ 07</span>
+          <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(231,229,223,.5),rgba(231,229,223,.08));"></span>
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(231,229,223,.8);">A história · A virada</span>
+        </div>
+      </div>
+      <div style="position:absolute;bottom:clamp(20px,3vw,44px);left:0;right:0;padding:0 clamp(24px,6vw,110px);">
+        <div style="max-width:1240px;margin:0 auto;">
+          <p style="margin:0;font:400 clamp(2.4rem,7vw,6rem)/.9 'Anton',sans-serif;text-transform:uppercase;color:#F1E1B2;text-shadow:0 2px 30px rgba(10,11,12,.6);">Do precipício<br>à prosperidade</p>
+        </div>
+      </div>
+    </figure>
+
+    <div style="max-width:1240px;margin:0 auto;padding:0 clamp(24px,6vw,110px);">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(36px,4.5vw,72px);align-items:start;margin-bottom:clamp(48px,6vw,88px);">
+        <div>
+          <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#8A2A16;margin-bottom:clamp(18px,2vw,26px);">Versão digna · ~90 palavras</span>
+          <p style="margin:0;font:500 clamp(1.15rem,1.55vw,1.42rem)/1.52 'Archivo';color:#2A2C2E;">Aos 25 anos eu apostei tudo e me mudei pra abrir um negócio. Quebrou. Voltei sem nada, morando de favor com minha mulher e minhas filhas. Foi a minha vaca caindo no precipício. Sem chão, eu virei corretor — e sem ter em que me segurar, descobri que era capaz de mais do que eu imaginava. <span style="color:#7C0017;font-weight:700;">A fé me fez andar; o método me fez chegar.</span> Hoje eu ajudo corretores a empurrar a própria vaquinha e a descobrir do que são capazes.</p>
+        </div>
+        <div style="background:#141618;color:#EDEBE4;padding:clamp(30px,4vw,56px);align-self:stretch;display:flex;flex-direction:column;justify-content:center;">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#E7C77E;margin-bottom:clamp(16px,2vw,26px);">Versão de uma frase · bio</span>
+          <p style="margin:0;font:400 clamp(1.6rem,3vw,2.5rem)/1.02 'Anton',sans-serif;text-transform:uppercase;">Perdi tudo, confiei, e virei o jogo. Hoje ajudo corretores a largar a vaquinha e prosperar.</p>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(26,28,30,.55);margin-bottom:clamp(22px,2.6vw,32px);">Taglines · 05</span>
+      <div style="border-top:2px solid rgba(26,28,30,.24);">
+        <div style="display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);padding:clamp(18px,2vw,26px) 0;border-bottom:1px solid rgba(26,28,30,.16);flex-wrap:wrap;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;color:#7C0017;flex:none;width:2.4ch;">01</span>
+          <span style="flex:1;min-width:220px;font:400 clamp(1.4rem,2.8vw,2.3rem)/.98 'Anton',sans-serif;text-transform:uppercase;color:#1A1C1E;">Fé pra andar, método pra chegar.</span>
+          <span style="font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#F3E7D6;background:#7C0017;padding:6px 11px;flex:none;">Oficial</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);padding:clamp(18px,2vw,26px) 0;border-bottom:1px solid rgba(26,28,30,.16);flex-wrap:wrap;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;color:#7C0017;flex:none;width:2.4ch;">02</span>
+          <span style="flex:1;min-width:220px;font:italic 500 clamp(1.4rem,2.6vw,2.1rem)/1.1 'Archivo';color:#1A1C1E;">Qual é a sua vaquinha?</span>
+          <span style="font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#7C0017;border:1px solid rgba(124,0,23,.45);padding:6px 11px;flex:none;">Assinatura</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);padding:clamp(18px,2vw,26px) 0;border-bottom:1px solid rgba(26,28,30,.16);flex-wrap:wrap;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.4);flex:none;width:2.4ch;">03</span>
+          <span style="flex:1;min-width:220px;font:400 clamp(1.3rem,2.4vw,2rem)/1 'Anton',sans-serif;text-transform:uppercase;color:#3A3E42;">Confia, e caminha.</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);padding:clamp(18px,2vw,26px) 0;border-bottom:1px solid rgba(26,28,30,.16);flex-wrap:wrap;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.4);flex:none;width:2.4ch;">04</span>
+          <span style="flex:1;min-width:220px;font:400 clamp(1.3rem,2.4vw,2rem)/1 'Anton',sans-serif;text-transform:uppercase;color:#3A3E42;">Vai dar certo. Mas você vai ter que andar.</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:clamp(14px,2vw,32px);padding:clamp(18px,2vw,26px) 0;border-bottom:1px solid rgba(26,28,30,.16);flex-wrap:wrap;">
+          <span style="font:600 12px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.4);flex:none;width:2.4ch;">05</span>
+          <span style="flex:1;min-width:220px;font:400 clamp(1.3rem,2.4vw,2rem)/1 'Anton',sans-serif;text-transform:uppercase;color:#3A3E42;">A vaquinha te alimenta. E te prende.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§08 A marca — o símbolo" style="position:relative;background:#C6C6C1;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(46px,5.4vw,80px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 08</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">A marca · O símbolo</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(24px,3vw,48px);align-items:stretch;margin-bottom:clamp(56px,7vw,100px);">
+        <div style="position:relative;background:#111214;display:flex;align-items:center;justify-content:center;padding:clamp(48px,7vw,96px);min-height:360px;overflow:hidden;">
+          <div style="position:absolute;left:44%;top:-10%;width:22%;height:130%;transform:rotate(9deg);background:linear-gradient(180deg,rgba(243,226,176,.18),transparent 70%);filter:blur(22px);mix-blend-mode:screen;"></div>
+          <svg viewBox="0 0 100 100" width="230" height="230" role="img" aria-label="Monograma Valter Cantanhede — a porta de luz" style="position:relative;max-width:62%;height:auto;">
+            <rect x="16" y="14" width="66" height="14" fill="#C9C9C3"></rect><rect x="16" y="14" width="14" height="72" fill="#C9C9C3"></rect><rect x="16" y="72" width="66" height="14" fill="#C9C9C3"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 9px rgba(243,226,176,.85))"></rect>
+          </svg>
+        </div>
+        <div style="display:flex;flex-direction:column;justify-content:center;">
+          <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(26,28,30,.5);margin-bottom:clamp(14px,1.6vw,20px);">O Limiar</span>
+          <p style="margin:0 0 clamp(18px,2vw,26px);font:400 clamp(2rem,4.4vw,3.4rem)/.94 'Anton',sans-serif;text-transform:uppercase;">A porta como arquitetura de luz.</p>
+          <p style="margin:0;max-width:46ch;font:500 clamp(1.05rem,1.4vw,1.24rem)/1.52 'Archivo';color:#3A3E42;">Um "C" angular de Cantanhede, erguido como um batente de concreto. A barra que o corta é o <em>limiar</em> — e a fresta por onde a luz entra: a passagem do escuro à luz. A herança e a fé no mesmo desenho.</p>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(26,28,30,.5);margin-bottom:clamp(20px,2.4vw,30px);">Três leituras</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:rgba(26,28,30,.18);border:1px solid rgba(26,28,30,.18);">
+        <div style="background:#C6C6C1;padding:clamp(28px,3vw,42px);display:flex;flex-direction:column;gap:clamp(18px,2.2vw,28px);">
+          <div style="background:#141618;padding:22px;display:flex;justify-content:center;">
+            <svg viewBox="0 0 100 100" width="64" height="64" role="img" aria-label="Leitura: a letra C"><rect x="16" y="14" width="66" height="14" fill="#C9C9C3"></rect><rect x="16" y="14" width="14" height="72" fill="#C9C9C3"></rect><rect x="16" y="72" width="66" height="14" fill="#C9C9C3"></rect><rect x="44" y="43" width="52" height="13" fill="rgba(201,201,195,.22)"></rect></svg>
+          </div>
+          <div><p style="margin:0 0 5px;font:400 1.3rem/.95 'Anton',sans-serif;text-transform:uppercase;">A letra C</p><p style="margin:0;font:500 .96rem/1.42 'Archivo';color:#55585B;">De Cantanhede — a herança, sussurrada.</p></div>
+        </div>
+        <div style="background:#C6C6C1;padding:clamp(28px,3vw,42px);display:flex;flex-direction:column;gap:clamp(18px,2.2vw,28px);">
+          <div style="background:#141618;padding:22px;display:flex;justify-content:center;">
+            <svg viewBox="0 0 100 100" width="64" height="64" role="img" aria-label="Leitura: a porta e a luz"><rect x="16" y="14" width="66" height="14" fill="#C9C9C3"></rect><rect x="16" y="14" width="14" height="72" fill="#C9C9C3"></rect><rect x="16" y="72" width="66" height="14" fill="#C9C9C3"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 8px rgba(243,226,176,.9))"></rect></svg>
+          </div>
+          <div><p style="margin:0 0 5px;font:400 1.3rem/.95 'Anton',sans-serif;text-transform:uppercase;">A porta de luz</p><p style="margin:0;font:500 .96rem/1.42 'Archivo';color:#55585B;">O limiar por onde a fé entra.</p></div>
+        </div>
+        <div style="background:#C6C6C1;padding:clamp(28px,3vw,42px);display:flex;flex-direction:column;gap:clamp(18px,2.2vw,28px);">
+          <div style="background:#141618;padding:22px;display:flex;justify-content:center;">
+            <svg viewBox="0 0 100 100" width="64" height="64" role="img" aria-label="Leitura: o horizonte"><rect x="16" y="14" width="66" height="14" fill="rgba(201,201,195,.22)"></rect><rect x="16" y="14" width="14" height="72" fill="rgba(201,201,195,.22)"></rect><rect x="16" y="72" width="66" height="14" fill="rgba(201,201,195,.22)"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 8px rgba(243,226,176,.9))"></rect></svg>
+          </div>
+          <div><p style="margin:0 0 5px;font:400 1.3rem/.95 'Anton',sans-serif;text-transform:uppercase;">O horizonte</p><p style="margin:0;font:500 .96rem/1.42 'Archivo';color:#55585B;">A linha que projeta pra frente — prosperar.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§08 Construção &amp; variantes" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(60px,7vw,110px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(26,28,30,.5);margin-bottom:clamp(26px,3vw,40px);">Construção &amp; proteção</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:clamp(18px,2vw,28px);margin-bottom:clamp(48px,6vw,88px);">
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:1/1;background:#DBDAD5;border:1px solid rgba(26,28,30,.2);background-image:linear-gradient(rgba(26,28,30,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,30,.1) 1px,transparent 1px);background-size:10% 10%;">
+            <svg viewBox="0 0 100 100" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0;padding:16%;" role="img" aria-label="Construção do monograma"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.6);">Grade 100u · haste 14u.<br>Cantos retos, cast em concreto.</figcaption>
+        </figure>
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:1/1;background:#DBDAD5;border:1px solid rgba(26,28,30,.2);display:flex;align-items:center;justify-content:center;">
+            <div style="position:absolute;inset:16%;border:1px dashed rgba(124,0,23,.6);"></div>
+            <svg viewBox="0 0 100 100" width="50%" height="50%" role="img" aria-label="Área de proteção"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+            <span style="position:absolute;top:calc(16% - 22px);left:50%;transform:translateX(-50%);font:600 11px/1 'IBM Plex Mono',monospace;color:#7C0017;">X</span>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.6);">Área de proteção = X.<br>X = altura da haste. Nada invade.</figcaption>
+        </figure>
+        <figure style="margin:0;">
+          <div style="aspect-ratio:1/1;background:#DBDAD5;border:1px solid rgba(26,28,30,.2);display:flex;align-items:center;justify-content:center;gap:clamp(22px,4vw,44px);">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:12px;">
+              <svg viewBox="0 0 100 100" width="52" height="52" role="img" aria-label="Mínimo digital"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+              <span style="font:600 10px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.6);">24 px</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:12px;">
+              <svg viewBox="0 0 100 100" width="30" height="30" role="img" aria-label="Mínimo impresso"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+              <span style="font:600 10px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.6);">8 mm</span>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.6);">Tamanho mínimo.<br>Abaixo disso, o limiar some.</figcaption>
+        </figure>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(26,28,30,.5);margin-bottom:clamp(20px,2.4vw,30px);">Cores da marca</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:clamp(14px,1.6vw,22px);">
+        <div style="aspect-ratio:1/1;background:#C6C6C1;border:1px solid rgba(26,28,30,.2);display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 100 100" width="46%" role="img" aria-label="Positivo"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg></div>
+        <div style="aspect-ratio:1/1;background:#111214;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 100 100" width="46%" role="img" aria-label="Reverso"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 7px rgba(243,226,176,.9))"></rect></svg></div>
+        <div style="aspect-ratio:1/1;background:#7C0017;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 100 100" width="46%" role="img" aria-label="Sangue"><rect x="16" y="14" width="66" height="14" fill="#F3E7D6"></rect><rect x="16" y="14" width="14" height="72" fill="#F3E7D6"></rect><rect x="16" y="72" width="66" height="14" fill="#F3E7D6"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6"></rect></svg></div>
+        <div style="aspect-ratio:1/1;background:#0C2748;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 100 100" width="46%" role="img" aria-label="Sobre navy RE/MAX"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#E7C77E"></rect></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§09 Assinatura &amp; lockups" style="position:relative;background:#C6C6C1;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(40px,4.8vw,68px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 09</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Assinatura &amp; Lockups</span>
+      </div>
+
+      <div style="position:relative;background:#111214;color:#EDEBE4;padding:clamp(44px,6vw,90px) clamp(28px,5vw,72px);margin-bottom:clamp(44px,5vw,72px);overflow:hidden;text-align:center;">
+        <div style="position:absolute;left:40%;top:-20%;width:26%;height:140%;transform:rotate(10deg);background:linear-gradient(180deg,rgba(243,226,176,.16),transparent 70%);filter:blur(30px);mix-blend-mode:screen;"></div>
+        <h3 style="position:relative;margin:0;font:400 clamp(2.6rem,10vw,8.5rem)/.86 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Valter Cantanhede</h3>
+        <span style="position:relative;display:block;margin-top:clamp(18px,2vw,26px);font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.55);">Marca-nome · Anton · monólito</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:rgba(26,28,30,.16);border:1px solid rgba(26,28,30,.16);">
+        <div style="background:#C6C6C1;padding:clamp(30px,3.4vw,48px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(28px,3vw,44px);">01 · Assinatura principal</span>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <svg viewBox="0 0 100 100" width="58" height="58" style="flex:none;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+            <span style="font:400 clamp(18px,2vw,26px)/.9 'Anton',sans-serif;text-transform:uppercase;">Valter<br>Cantanhede</span>
+          </div>
+        </div>
+        <div style="background:#C6C6C1;padding:clamp(30px,3.4vw,48px);text-align:center;">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(20px,2.4vw,32px);text-align:left;">02 · Empilhada</span>
+          <svg viewBox="0 0 100 100" width="54" height="54" style="margin:0 auto 14px;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+          <div style="font:400 clamp(20px,2.2vw,28px)/.92 'Anton',sans-serif;text-transform:uppercase;">Valter<br>Cantanhede</div>
+        </div>
+        <div style="background:#C6C6C1;padding:clamp(30px,3.4vw,48px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(24px,2.8vw,38px);">03 · Com tagline</span>
+          <div style="font:400 clamp(24px,2.6vw,34px)/.9 'Anton',sans-serif;text-transform:uppercase;">Valter Cantanhede</div>
+          <div style="height:2px;background:#7C0017;margin:14px 0;width:64px;"></div>
+          <div style="font:600 clamp(12px,1.3vw,14px)/1.3 'Archivo';letter-spacing:.06em;text-transform:uppercase;color:#3A3E42;">Fé pra andar, método pra chegar.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§10 Paleta — Concreto Sagrado" style="position:relative;background:#C6C6C1;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(40px,4.8vw,68px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 10</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Paleta · Concreto Sagrado</span>
+      </div>
+
+      <p style="margin:0 0 clamp(40px,4.8vw,72px);max-width:20ch;font:400 clamp(2.2rem,6vw,4.8rem)/.92 'Anton',sans-serif;text-transform:uppercase;">Concreto frio, luz sagrada, <span style="color:#7C0017;">sangue.</span></p>
+
+      <div style="margin-bottom:clamp(52px,6.5vw,96px);">
+        <div style="display:flex;height:clamp(64px,8vw,104px);border:1px solid rgba(26,28,30,.2);overflow:hidden;">
+          <div style="flex:0 0 15%;background:#7C0017;"></div>
+          <div style="flex:0 0 15%;background:#0C2748;"></div>
+          <div style="flex:1;background:linear-gradient(90deg,#141618 0%,#6B6E71 48%,#C6C6C1 76%,#F1DFA6 100%);"></div>
+        </div>
+        <div style="display:flex;margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(26,28,30,.62);">
+          <div style="flex:0 0 15%;padding-right:8px;">15% · Cantanhede<br><span style="color:rgba(26,28,30,.42);">o bordô</span></div>
+          <div style="flex:0 0 15%;padding-right:8px;">15% · RE/MAX<br><span style="color:rgba(26,28,30,.42);">o navy</span></div>
+          <div style="flex:1;">70% · Concreto Sagrado<br><span style="color:rgba(26,28,30,.42);">do escuro à luz</span></div>
+        </div>
+      </div>
+
+      <span style="display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(26,28,30,.5);margin-bottom:clamp(22px,2.6vw,34px);">O sistema</span>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:clamp(14px,1.6vw,22px);margin-bottom:clamp(40px,5vw,72px);">
+        <div><div style="aspect-ratio:5/4;background:#0A0B0C;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Abismo</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#0A0B0C</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">O escuro. O precipício.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#2A2E33;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Concreto</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#2A2E33</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">A matéria. O alicerce.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#6B6E71;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Cinza</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#6B6E71</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">Concreto ao meio-dia.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#C6C6C1;border:1px solid rgba(26,28,30,.16);"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Cimento</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#C6C6C1</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">A luz difusa. O fundo.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#F1DFA6;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Luz</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#F1DFA6</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">A fé. A fresta de luz.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#B8863C;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Folha de ouro</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#B8863C</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">Ouro de ícone, matte.</p></div>
+        <div><div style="aspect-ratio:5/4;background:#7C0017;"></div><p style="margin:14px 0 3px;font:400 1.1rem/1 'Anton',sans-serif;text-transform:uppercase;">Sangue</p><p style="margin:0 0 6px;font:500 11px/1 'IBM Plex Mono',monospace;color:#8A2A16;">#7C0017</p><p style="margin:0;font:500 .88rem/1.4 'Archivo';color:#55585B;">O humano. O coração.</p></div>
+      </div>
+
+      <div style="display:flex;gap:16px;align-items:flex-start;border-left:3px solid #7C0017;padding:clamp(16px,1.8vw,22px) clamp(18px,2vw,26px);background:rgba(26,28,30,.04);">
+        <span style="font:400 22px/1 'Archivo';color:#7C0017;flex:none;">⚠</span>
+        <p style="margin:0;font:600 clamp(.95rem,1.2vw,1.1rem)/1.45 'Archivo';color:#2A2C2E;">A luz é <em>folha de ouro de igreja</em> — matte, de ícone e vitral. Nunca o dourado brilhante de guru. Essa é a linha fina entre o sagrado e o cafona.</p>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§11 Tipografia" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(44px,5.2vw,76px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 11</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Tipografia</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1px;background:rgba(26,28,30,.16);border:1px solid rgba(26,28,30,.16);margin-bottom:clamp(44px,5vw,72px);">
+        <div style="position:relative;background:#111214;color:#EDEBE4;padding:clamp(28px,3.4vw,48px);overflow:hidden;">
+          <div style="position:absolute;left:30%;top:-20%;width:30%;height:150%;transform:rotate(11deg);background:linear-gradient(180deg,rgba(243,226,176,.16),transparent 70%);filter:blur(26px);mix-blend-mode:screen;"></div>
+          <div style="position:relative;font:400 clamp(6rem,15vw,12rem)/.8 'Anton',sans-serif;color:#F1DFA6;">FÉ</div>
+          <div style="position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:clamp(22px,2.6vw,34px) 0 6px;">
+            <span style="font:400 clamp(1.6rem,2.4vw,2.1rem)/1 'Anton',sans-serif;text-transform:uppercase;">Anton</span>
+            <span style="font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#E7C77E;">O monumento</span>
+          </div>
+          <p style="position:relative;margin:0;font:500 1rem/1.45 'Archivo';color:#B7B6B1;">Palavras cravadas em pedra: FÉ, MÉTODO, VAQUINHA, títulos e a marca-nome.</p>
+        </div>
+        <div style="background:#CACAC5;padding:clamp(28px,3.4vw,48px);">
+          <div style="font:900 clamp(5rem,12vw,9rem)/.82 'Archivo';letter-spacing:-.03em;">Aa</div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:clamp(22px,2.6vw,34px) 0 6px;">
+            <span style="font:800 clamp(1.4rem,2.2vw,1.9rem)/1 'Archivo';">Archivo</span>
+            <span style="font:500 11px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#8A2A16;">A estrutura</span>
+          </div>
+          <p style="margin:0 0 clamp(16px,1.8vw,24px);font:500 1rem/1.45 'Archivo';color:#55585B;">Corpo, rótulos e a voz — inclusive as citações, no itálico.</p>
+          <p style="margin:0;font:1rem/1.7 'Archivo';color:#2A2C2E;"><span style="font-weight:400;">Regular</span> · <span style="font-weight:500;">Medium</span> · <span style="font-weight:600;">Semibold</span> · <span style="font-weight:700;">Bold</span> · <span style="font-weight:900;">Black</span></p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(18px,2vw,28px);">
+        <div style="border:1px solid rgba(26,28,30,.16);padding:clamp(26px,3vw,40px);">
+          <div style="font:500 clamp(1.5rem,2.4vw,2rem)/1.1 'IBM Plex Mono',monospace;letter-spacing:-.01em;margin-bottom:clamp(18px,2vw,26px);">IBM Plex<br>Mono</div>
+          <p style="margin:0 0 14px;font:500 .98rem/1.45 'Archivo';color:#55585B;">A fôrma, a coordenada, o código — a textura de obra que marca cada seção.</p>
+          <p style="margin:0;font:500 12px/1.8 'IBM Plex Mono',monospace;letter-spacing:.08em;color:#8A2A16;">§ 03 · #7C0017 · 100u · CONCRETO SAGRADO</p>
+        </div>
+        <div style="border:1px solid rgba(26,28,30,.16);padding:clamp(26px,3vw,40px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#8A2A16;margin-bottom:clamp(14px,1.6vw,20px);">Hierarquia em uso</span>
+          <p style="margin:0 0 10px;font:400 clamp(1.7rem,3vw,2.4rem)/.92 'Anton',sans-serif;text-transform:uppercase;">Do sobreviver ao prosperar.</p>
+          <p style="margin:0;font:500 1.02rem/1.5 'Archivo';color:#2A2C2E;">O monólito crava a palavra na pedra; o corpo, em Archivo, carrega a fé. Frio e humano, juntos.</p>
+        </div>
+      </div>
+
+      <p style="margin:clamp(28px,3vw,40px) 0 0;font:500 11px/1.7 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:rgba(26,28,30,.5);">Nota · em peças RE/MAX oficiais, vale o par da rede — Montserrat + Poppins. A marca pessoal fala em Anton + Archivo.</p>
+    </div>
+  </section>
+
+  <section data-screen-label="§12 Co-branding RE/MAX" style="position:relative;background:#C6C6C1;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(38px,4.6vw,66px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 12</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Co-branding RE/MAX</span>
+      </div>
+
+      <p style="margin:0 0 clamp(40px,5vw,72px);max-width:22ch;font:400 clamp(1.9rem,4.6vw,3.4rem)/.94 'Anton',sans-serif;text-transform:uppercase;">Ele é o dono. A rede aparece — leve, sem tomar conta.</p>
+
+      <div style="position:relative;background:#111214;color:#EDEBE4;padding:clamp(36px,5vw,72px);margin-bottom:clamp(28px,3vw,44px);overflow:hidden;">
+        <div style="position:absolute;left:38%;top:-30%;width:26%;height:160%;transform:rotate(11deg);background:linear-gradient(180deg,rgba(243,226,176,.13),transparent 70%);filter:blur(30px);mix-blend-mode:screen;"></div>
+        <span style="position:relative;display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.5);margin-bottom:clamp(30px,3.6vw,52px);">Lockup de endosso</span>
+        <div style="position:relative;display:flex;align-items:center;gap:clamp(24px,4vw,56px);flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <svg viewBox="0 0 100 100" width="54" height="54" style="flex:none;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 6px rgba(243,226,176,.8))"></rect></svg>
+            <span style="font:400 clamp(17px,1.9vw,23px)/.9 'Anton',sans-serif;text-transform:uppercase;">Valter<br>Cantanhede</span>
+          </div>
+          <div style="width:1px;height:64px;background:rgba(231,229,223,.28);"></div>
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img src="assets/remax-pin.png" alt="Pin oficial RE/MAX" style="height:72px;width:auto;flex:none;display:block;">
+            <div>
+              <span style="display:block;font:500 10px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#E7C77E;margin-bottom:6px;">à frente da</span>
+              <span style="font:700 clamp(15px,1.6vw,19px)/1.04 'Archivo';letter-spacing:.06em;">RE/MAX Operation</span>
+            </div>
+          </div>
+        </div>
+        <p style="position:relative;margin:clamp(28px,3.4vw,48px) 0 0;font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:rgba(231,229,223,.45);">Pin oficial da RE/MAX — cores fixas. Nunca recolorir, girar ou distorcer.</p>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:rgba(26,28,30,.16);border:1px solid rgba(26,28,30,.16);margin-bottom:clamp(28px,3vw,44px);">
+        <div style="background:#C6C6C1;padding:clamp(24px,2.8vw,38px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:16px;">Navy no comando</span>
+          <div style="display:flex;gap:10px;">
+            <div><div style="width:clamp(48px,6vw,64px);height:clamp(48px,6vw,64px);background:#0C2748;"></div><p style="margin:8px 0 0;font:500 10px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.55);">#0C2748</p></div>
+            <div><div style="width:clamp(48px,6vw,64px);height:clamp(48px,6vw,64px);background:#000B35;"></div><p style="margin:8px 0 0;font:500 10px/1 'IBM Plex Mono',monospace;color:rgba(26,28,30,.55);">#000B35</p></div>
+          </div>
+        </div>
+        <div style="background:#C6C6C1;padding:clamp(24px,2.8vw,38px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:16px;">Pin tricolor · fixo</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <div style="width:38px;height:38px;background:#650000;"></div>
+            <div style="width:38px;height:38px;background:#FF1200;"></div>
+            <div style="width:38px;height:38px;background:#0043FF;"></div>
+            <div style="width:38px;height:38px;background:#F8F8EE;border:1px solid rgba(26,28,30,.2);"></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:rgba(26,28,30,.16);border:1px solid rgba(26,28,30,.16);">
+        <div style="background:#C6C6C1;padding:clamp(22px,2.4vw,32px);"><span style="font:700 15px/1 'Archivo';color:#7C0017;">✓</span><p style="margin:12px 0 0;font:500 1.02rem/1.42 'Archivo';color:#2A2C2E;">Valter é a marca principal; a RE/MAX <em>endossa</em> e credibiliza.</p></div>
+        <div style="background:#C6C6C1;padding:clamp(22px,2.4vw,32px);"><span style="font:700 15px/1 'Archivo';color:#7C0017;">✓</span><p style="margin:12px 0 0;font:500 1.02rem/1.42 'Archivo';color:#2A2C2E;">Use sempre o <em>arquivo oficial</em> do pin, com suas cores fixas.</p></div>
+        <div style="background:#C6C6C1;padding:clamp(22px,2.4vw,32px);"><span style="font:700 15px/1 'Archivo';color:rgba(26,28,30,.4);">✕</span><p style="margin:12px 0 0;font:500 1.02rem/1.42 'Archivo';color:#2A2C2E;">Nunca recolorir, girar, distorcer ou aplicar efeito no pin.</p></div>
+        <div style="background:#C6C6C1;padding:clamp(22px,2.4vw,32px);"><span style="font:700 15px/1 'Archivo';color:rgba(26,28,30,.4);">✕</span><p style="margin:12px 0 0;font:500 1.02rem/1.42 'Archivo';color:#2A2C2E;">O navy não domina — entra pontual; o concreto e a luz comandam.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§13 Componentes" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(44px,5.2vw,76px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 13</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Componentes</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:rgba(26,28,30,.16);border:1px solid rgba(26,28,30,.16);">
+        <div style="background:#CACAC5;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(24px,2.8vw,36px);">Botões · cantos retos</span>
+          <div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start;">
+            <button style="border:none;cursor:pointer;background:#7C0017;color:#F3E7D6;font:700 14px/1 'Archivo';letter-spacing:.02em;padding:16px 26px;">Fale com o Valter →</button>
+            <button style="cursor:pointer;background:transparent;color:#1A1C1E;font:700 14px/1 'Archivo';letter-spacing:.02em;padding:15px 25px;border:2px solid #1A1C1E;">Conheça o método</button>
+            <span style="display:inline-flex;align-items:center;gap:8px;cursor:pointer;background:#0C2748;color:#F3E7D6;font:600 12px/1 'Archivo';letter-spacing:.04em;padding:12px 20px;border-radius:100px;">Pílula · co-brand RE/MAX</span>
+          </div>
+        </div>
+
+        <div style="background:#CACAC5;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(24px,2.8vw,36px);">Selos &amp; chips</span>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <span style="font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#F3E7D6;background:#7C0017;padding:8px 13px;">Oficial</span>
+            <span style="font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#8A2A16;border:1px solid rgba(124,0,23,.5);padding:7px 12px;">Assinatura</span>
+            <span style="font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#F1DFA6;background:#141618;padding:8px 13px;">Concreto Sagrado</span>
+            <span style="display:inline-flex;align-items:center;gap:8px;font:600 13px/1 'Archivo';color:#1A1C1E;border:2px solid #1A1C1E;padding:9px 16px;">Qual é a sua vaquinha?</span>
+          </div>
+        </div>
+
+        <div style="background:#CACAC5;padding:clamp(28px,3vw,42px);">
+          <span style="display:block;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.45);margin-bottom:clamp(24px,2.8vw,36px);">Malha de obra</span>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+            <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 00</span>
+            <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.5),rgba(26,28,30,.06));"></span>
+            <span style="font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(26,28,30,.5);">Seção</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;">
+            <span style="font:600 12px/1.4 'IBM Plex Mono',monospace;color:rgba(26,28,30,.5);">＋ 00°<br>coord.</span>
+            <div style="flex:1;height:44px;background-image:linear-gradient(rgba(26,28,30,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(26,28,30,.16) 1px,transparent 1px);background-size:22px 22px;border:1px solid rgba(26,28,30,.14);"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§14 Aplicações — Post de feed" style="position:relative;background:#C6C6C1;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(30px,3.6vw,50px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 14</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Aplicações · Post de feed</span>
+      </div>
+      <p style="margin:0 0 clamp(40px,5vw,72px);max-width:26ch;font:400 clamp(1.9rem,4.4vw,3.4rem)/.92 'Anton',sans-serif;text-transform:uppercase;">A peça que mais roda. Três direções, <span style="color:#7C0017;">um sistema.</span></p>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:clamp(18px,2.4vw,32px);">
+
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:1/1;background:#0A0B0C;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:7.5cqw;" data-comment-anchor="f89d2764c3-div">
+            <div style="position:absolute;left:24%;top:-12%;width:20%;height:130%;transform:rotate(10deg);background:linear-gradient(180deg,rgba(243,226,176,.2),transparent 66%);filter:blur(16px);mix-blend-mode:screen;" data-comment-anchor="1f5f535ea6-div"></div>
+            <div style="position:relative;display:flex;justify-content:space-between;align-items:center;">
+              <svg viewBox="16 14 80 72" style="position:relative;width:8cqw;height:7.2cqw;overflow:visible;" role="img" aria-label="Monograma Valter Cantanhede"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 4px rgba(243,226,176,.9))"></rect></svg>
+              
+            </div>
+            <div style="position:relative;margin-top:auto;">
+              <span style="display:block;font:600 2.8cqw/1 'IBM Plex Mono',monospace;letter-spacing:.34em;text-transform:uppercase;color:#E7C77E;margin-bottom:3.5cqw;">A provocação</span>
+              <p style="margin:0;font:400 11cqw/.9 'Anton',sans-serif;text-transform:uppercase;color:#F1DFA6;text-shadow:0 0 26px rgba(243,226,176,.28);">Qual é a sua vaquinha?</p>
+            </div>
+            <div style="position:relative;margin-top:6cqw;padding-top:3.5cqw;border-top:1px solid rgba(231,229,223,.2);display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw;">
+              <span style="font:700 3cqw/1 'Archivo';letter-spacing:.02em;text-transform:uppercase;color:#E7E5DF;">Valter Cantanhede</span>
+              <span style="font:600 2.3cqw/1.35 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:rgba(231,229,223,.6);text-align:right;">Fé pra andar,<br>método pra chegar</span>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);"><sc-if value="{{ isVaquinha }}" hint-placeholder-val="{{ true }}"><span style="color:#7C0017;font-weight:700;">★ Em destaque</span></sc-if><span>01 · Frase oficial · 1080×1080</span></figcaption>
+        </figure>
+
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:1/1;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:7.5cqw;">
+            <img src="assets/waterfront-sunset.png" alt="Valter na orla ao pôr do sol, em claro-escuro" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% center;filter:contrast(1.16) brightness(.78) saturate(.82);">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,12,.55) 0%,rgba(10,11,12,.12) 32%,rgba(10,11,12,.82) 100%);" data-comment-anchor="f04e9ed274-div"></div>
+            <div style="position:relative;display:flex;justify-content:space-between;align-items:center;" data-comment-anchor="123164121b-div">
+              <svg viewBox="16 14 80 72" style="position:relative;width:8cqw;height:7.2cqw;overflow:visible;" role="img" aria-label="Monograma Valter Cantanhede"><rect x="16" y="14" width="66" height="14" fill="#F4EEE4"></rect><rect x="16" y="14" width="14" height="72" fill="#F4EEE4"></rect><rect x="16" y="72" width="66" height="14" fill="#F4EEE4"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6"></rect></svg>
+              
+            </div>
+            <div style="position:relative;margin-top:auto;">
+              <span style="display:block;width:11cqw;height:2px;background:#F1DFA6;margin-bottom:4cqw;"></span>
+              <p style="margin:0 0 5cqw;font:400 8.6cqw/.94 'Anton',sans-serif;text-transform:uppercase;color:#F4EEE4;">Fé não é esperar sentado. É andar acreditando.</p>
+              <span style="font:700 2.9cqw/1 'Archivo';letter-spacing:.02em;text-transform:uppercase;color:rgba(244,238,228,.92);">Valter Cantanhede</span>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);"><sc-if value="{{ isFe }}" hint-placeholder-val="{{ false }}"><span style="color:#7C0017;font-weight:700;">★ Em destaque</span></sc-if><span>02 · Fé · claro-escuro</span></figcaption>
+        </figure>
+
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:1/1;background:#22262A;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:7.5cqw;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 9cqw);" data-comment-anchor="6d530d8955-div">
+            <div style="position:absolute;right:-6cqw;bottom:-6cqw;font:400 40cqw/.7 'Anton',sans-serif;color:rgba(255,255,255,.03);pointer-events:none;">M</div>
+            <div style="position:relative;display:flex;justify-content:space-between;align-items:center;" data-comment-anchor="73cae07d1a-div">
+              <svg viewBox="16 14 80 72" style="position:relative;width:8cqw;height:7.2cqw;overflow:visible;" role="img" aria-label="Monograma Valter Cantanhede"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#E7C77E"></rect></svg>
+              
+            </div>
+            <div style="position:relative;margin-top:auto;">
+              <span style="display:inline-block;font:600 2.7cqw/1 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#E7C77E;margin-bottom:3.5cqw;">✕ Sem fórmula mágica</span>
+              <p style="margin:0;font:800 7cqw/1.1 'Archivo';letter-spacing:-.015em;color:#EDEBE4;">Quem te vende fórmula mágica nunca <span style="color:#E7C77E;">empurrou vaca nenhuma no precipício.</span></p>
+            </div>
+            <div style="position:relative;margin-top:6cqw;padding-top:3.5cqw;border-top:1px solid rgba(231,229,223,.16);display:flex;justify-content:space-between;align-items:flex-end;gap:3cqw;">
+              <span style="font:700 3cqw/1 'Archivo';letter-spacing:.02em;text-transform:uppercase;color:#E7E5DF;">Valter Cantanhede</span>
+              <span style="font:600 2.4cqw/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(231,229,223,.6);">Método pra chegar</span>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:7px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);"><sc-if value="{{ isMetodo }}" hint-placeholder-val="{{ false }}"><span style="color:#7C0017;font-weight:700;">★ Em destaque</span></sc-if><span>03 · Método · citação</span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§15 Aplicações — O kit" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(76px,8.5vw,150px) clamp(24px,6vw,110px) clamp(30px,4vw,60px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:clamp(40px,4.8vw,70px);">
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.18em;color:#8A2A16;">§ 15</span>
+        <span style="height:1px;flex:1;background:linear-gradient(90deg,rgba(26,28,30,.34),rgba(26,28,30,.06));"></span>
+        <span style="font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.24em;text-transform:uppercase;color:rgba(26,28,30,.55);">Aplicações · O kit</span>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,32px);align-items:stretch;">
+        <figure style="margin:0;flex:1 1 230px;max-width:310px;">
+          <div style="position:relative;aspect-ratio:9/16;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:8cqw;">
+            <img src="assets/azulejo-street.png" alt="Valter caminhando por rua histórica, em claro-escuro" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% center;filter:contrast(1.16) brightness(.74) saturate(.78);">
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,12,.62) 0%,rgba(10,11,12,.12) 30%,rgba(10,11,12,.18) 54%,rgba(10,11,12,.88) 100%);" data-comment-anchor="221ad6b60a-div"></div>
+            <svg viewBox="16 14 80 72" style="position:relative;width:12cqw;height:10.8cqw;overflow:visible;" role="img" aria-label="Monograma Valter Cantanhede"><rect x="16" y="14" width="66" height="14" fill="#F4EEE4"></rect><rect x="16" y="14" width="14" height="72" fill="#F4EEE4"></rect><rect x="16" y="72" width="66" height="14" fill="#F4EEE4"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6"></rect></svg>
+            
+            <div style="position:relative;margin-top:auto;">
+              <span style="display:block;width:16cqw;height:2px;background:#F1DFA6;margin-bottom:5cqw;"></span>
+              <p style="margin:0;font:400 11cqw/.96 'Anton',sans-serif;text-transform:uppercase;color:#F4EEE4;">Fé não é esperar sentado. É andar acreditando.</p>
+              <p style="margin:6cqw 0 0;font:600 3.4cqw/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(244,238,228,.7);">arrasta pra cima ↑</p>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Story · 1080 × 1920</figcaption>
+        </figure>
+
+        <figure style="margin:0;flex:3 1 360px;display:flex;flex-direction:column;">
+          <div style="position:relative;aspect-ratio:16/9;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:5.5cqw;">
+            <img src="assets/hero-threshold.png" alt="Valter entre o concreto bruto e o acabamento fino" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% center;filter:contrast(1.14) brightness(.8) saturate(.8);">
+            <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,12,.9) 0%,rgba(10,11,12,.5) 44%,rgba(10,11,12,.1) 100%);"></div>
+            <div style="position:absolute;inset:0;mix-blend-mode:screen;background:linear-gradient(120deg,rgba(243,226,176,.14),transparent 46%);"></div>
+            <div style="position:relative;display:flex;justify-content:space-between;align-items:center;">
+              <svg viewBox="16 14 80 72" style="width:6cqw;height:5.4cqw;overflow:visible;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#F4EEE4"></rect><rect x="16" y="14" width="14" height="72" fill="#F4EEE4"></rect><rect x="16" y="72" width="66" height="14" fill="#F4EEE4"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6"></rect></svg>
+              <span style="font:600 1.8cqw/1 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,238,228,.75);">Capa de apresentação</span>
+            </div>
+            <div style="position:relative;margin-top:auto;max-width:78%;">
+              <span style="display:block;font:600 1.9cqw/1 'IBM Plex Mono',monospace;letter-spacing:.3em;text-transform:uppercase;color:#E7C77E;margin-bottom:2.4cqw;">Palestra</span>
+              <p style="margin:0;font:400 7.4cqw/.9 'Anton',sans-serif;letter-spacing:.005em;text-transform:uppercase;color:#F1DFA6;">Do precipício à prosperidade</p>
+              <p style="margin:2.6cqw 0 0;font:600 2.6cqw/1.2 'Archivo';letter-spacing:.06em;text-transform:uppercase;color:rgba(244,238,228,.9);">com Valter Cantanhede</p>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Capa de apresentação · 16 : 9</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§15 Plantão &amp; Cartão" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(30px,4vw,60px) clamp(24px,6vw,110px) clamp(30px,4vw,60px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <figure style="margin:0 0 clamp(30px,3.6vw,52px);">
+        <div style="position:relative;aspect-ratio:5/2;background:#141618;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;padding:5cqw;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 6cqw);">
+          <div style="position:absolute;right:16%;top:-24%;width:16%;height:150%;transform:rotate(11deg);background:linear-gradient(180deg,rgba(243,226,176,.16),transparent 66%);filter:blur(20px);mix-blend-mode:screen;"></div>
+          <div style="position:relative;display:flex;justify-content:space-between;align-items:center;">
+            <div style="display:flex;align-items:center;gap:2.4cqw;">
+              <svg viewBox="16 14 80 72" style="width:5.5cqw;height:4.95cqw;overflow:visible;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 4px rgba(243,226,176,.8))"></rect></svg>
+              <span style="font:400 2.8cqw/.92 'Anton',sans-serif;text-transform:uppercase;">Valter<br>Cantanhede</span>
+            </div>
+            <span style="font:600 1.7cqw/1 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(231,229,223,.7);">Plantão de vendas</span>
+          </div>
+          <div style="position:relative;margin:auto 0;">
+            <span style="display:block;width:9cqw;height:2px;background:#7C0017;margin-bottom:3cqw;"></span>
+            <p style="margin:0;font:400 9cqw/.9 'Anton',sans-serif;text-transform:uppercase;color:#F1DFA6;">Fé pra andar.<br>Método pra chegar.</p>
+          </div>
+          <div style="position:relative;display:flex;justify-content:space-between;align-items:flex-end;">
+            <span style="font:italic 500 2.4cqw/1.2 'Archivo';color:#E7C77E;">Qual é a sua vaquinha?</span>
+            <div style="display:flex;align-items:center;gap:2cqw;">
+              <img src="assets/remax-pin.png" alt="Pin RE/MAX" style="height:8.5cqw;width:auto;display:block;">
+              <span style="font:700 1.9cqw/1.2 'Archivo';letter-spacing:.06em;">RE/MAX<br>Operation</span>
+            </div>
+          </div>
+        </div>
+        <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Banner de plantão</figcaption>
+      </figure>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(18px,2.4vw,32px);">
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:90/55;background:#141618;color:#E7E5DF;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;">
+            <div style="position:absolute;left:60%;top:-30%;width:30%;height:160%;transform:rotate(12deg);background:linear-gradient(180deg,rgba(243,226,176,.14),transparent 70%);filter:blur(18px);mix-blend-mode:screen;"></div>
+            <svg viewBox="16 14 80 72" style="width:13cqw;height:11.7cqw;position:relative;overflow:visible;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#DEDDD8"></rect><rect x="16" y="14" width="14" height="72" fill="#DEDDD8"></rect><rect x="16" y="72" width="66" height="14" fill="#DEDDD8"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6" style="filter:drop-shadow(0 0 5px rgba(243,226,176,.85))"></rect></svg>
+            <div style="position:relative;">
+              <p style="margin:0 0 2.4cqw;font:400 9.5cqw/.9 'Anton',sans-serif;text-transform:uppercase;color:#EDEBE4;">Valter Cantanhede</p>
+              <p style="margin:0;font:600 3.6cqw/1.2 'Archivo';letter-spacing:.04em;text-transform:uppercase;color:#E7C77E;">Fé pra andar, método pra chegar.</p>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Cartão · frente</figcaption>
+        </figure>
+        <figure style="margin:0;">
+          <div style="position:relative;aspect-ratio:90/55;background:#7C0017;color:#F3E7D6;container-type:inline-size;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:8cqw;">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <svg viewBox="16 14 80 72" style="width:11cqw;height:9.9cqw;overflow:visible;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#F3E7D6"></rect><rect x="16" y="14" width="14" height="72" fill="#F3E7D6"></rect><rect x="16" y="72" width="66" height="14" fill="#F3E7D6"></rect><rect x="44" y="43" width="52" height="13" fill="#F1DFA6"></rect></svg>
+              <div style="display:flex;align-items:center;gap:2.4cqw;">
+                <img src="assets/remax-pin.png" alt="Pin RE/MAX" style="height:9cqw;width:auto;display:block;">
+                <span style="font:600 3cqw/1.2 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,231,214,.8);">RE/MAX<br>Operation</span>
+              </div>
+            </div>
+            <div>
+              <p style="margin:0 0 2.4cqw;font:400 5.6cqw/.98 'Anton',sans-serif;text-transform:uppercase;">Corretor · Dono da RE/MAX Operation</p>
+              <p style="margin:0;font:500 3.6cqw/1.3 'IBM Plex Mono',monospace;letter-spacing:.04em;color:rgba(243,231,214,.75);">[ e-mail · telefone ]</p>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Cartão · verso</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="§15 Assinatura &amp; Bio" style="position:relative;background:#CACAC5;color:#1A1C1E;padding:clamp(30px,4vw,60px) clamp(24px,6vw,110px) clamp(76px,8.5vw,140px);overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(18px,2.4vw,32px);align-items:start;">
+
+        <figure style="margin:0;">
+          <div style="background:#D7D7D2;border:1px solid rgba(26,28,30,.16);padding:clamp(24px,2.8vw,38px);display:flex;align-items:center;gap:clamp(18px,2.2vw,30px);">
+            <svg viewBox="0 0 100 100" width="60" height="60" style="flex:none;" role="img" aria-label="Monograma"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C"></rect></svg>
+            <div style="width:1px;align-self:stretch;background:rgba(26,28,30,.18);"></div>
+            <div>
+              <p style="margin:0 0 6px;font:400 clamp(1.3rem,1.9vw,1.7rem)/.9 'Anton',sans-serif;text-transform:uppercase;">Valter Cantanhede</p>
+              <p style="margin:0 0 9px;font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.04em;text-transform:uppercase;color:rgba(26,28,30,.55);">Corretor · À frente da RE/MAX Operation</p>
+              <p style="margin:0 0 9px;font:700 1rem/1.2 'Archivo';color:#7C0017;">Fé pra andar, método pra chegar.</p>
+              <p style="margin:0;font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.03em;color:rgba(26,28,30,.5);">[ e-mail · telefone ]</p>
+            </div>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Assinatura de e-mail</figcaption>
+        </figure>
+
+        <figure style="margin:0;">
+          <div style="background:#D7D7D2;border:1px solid rgba(26,28,30,.16);padding:clamp(24px,2.8vw,36px);max-width:480px;">
+            <div style="display:flex;align-items:center;gap:18px;margin-bottom:20px;">
+              <div style="width:80px;height:80px;border-radius:50%;overflow:hidden;flex:none;border:2px solid #7C0017;">
+                <img src="assets/waterfront-sunset.png" alt="Valter Cantanhede" style="width:100%;height:100%;object-fit:cover;object-position:32% 22%;filter:contrast(1.1) brightness(.9) saturate(.85);">
+              </div>
+              <div style="flex:1;display:flex;gap:8px;flex-wrap:wrap;">
+                <button style="cursor:pointer;border:none;background:#7C0017;color:#F3E7D6;font:700 12px/1 'Archivo';padding:11px 20px;">Seguir</button>
+                <button style="cursor:pointer;background:transparent;color:#1A1C1E;font:700 12px/1 'Archivo';padding:10px 18px;border:2px solid #1A1C1E;">Mensagem</button>
+              </div>
+            </div>
+            <p style="margin:0 0 10px;font:400 1.3rem/.92 'Anton',sans-serif;text-transform:uppercase;">Valter Cantanhede</p>
+            
+            <p style="margin:0;font:500 .98rem/1.5 'Archivo';color:#2A2C2E;">Corretor que perdeu tudo, confiou, e virou o jogo.<br>À frente da RE/MAX Operation.<br>Ajudo corretores a sair do comodismo pra previsibilidade.<br><span style="color:#7C0017;font-weight:700;">Fé pra andar, método pra chegar.</span></p>
+          </div>
+          <figcaption style="margin-top:14px;font:500 11px/1.5 'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(26,28,30,.55);">Bio · apresentação curta</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Colofão — a luz" style="position:relative;background:#C9C9C4;color:#1A1C1E;padding:clamp(80px,10vw,180px) clamp(24px,6vw,74px) clamp(40px,5vw,70px);overflow:hidden;">
+    <div style="position:absolute;inset:0;background:radial-gradient(72% 58% at 50% -6%,rgba(243,226,176,.7),transparent 62%);pointer-events:none;"></div>
+
+    <sc-if value="{{ gridMarks }}" hint-placeholder-val="{{ true }}">
+      <div style="position:absolute;z-index:2;right:clamp(24px,6vw,74px);top:clamp(70px,9vh,120px);text-align:right;font:500 10px/1.55 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:rgba(26,28,30,.42);">a luz ＋<br>99°</div>
+    </sc-if>
+
+    <div style="position:relative;max-width:1240px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:clamp(40px,5vw,72px);">
+        <svg viewBox="0 0 100 100" width="44" height="44" style="flex:none;" role="img" aria-label="Monograma Valter Cantanhede"><rect x="16" y="14" width="66" height="14" fill="#1A1C1E"></rect><rect x="16" y="14" width="14" height="72" fill="#1A1C1E"></rect><rect x="16" y="72" width="66" height="14" fill="#1A1C1E"></rect><rect x="44" y="43" width="52" height="13" fill="#B8863C" style="filter:drop-shadow(0 0 7px rgba(243,226,176,.9))"></rect></svg>
+        <span style="font:400 clamp(15px,1.6vw,20px)/.9 'Anton',sans-serif;text-transform:uppercase;">Valter Cantanhede</span>
+      </div>
+
+      <p style="margin:0 0 clamp(20px,2.4vw,32px);font:400 clamp(2.6rem,9vw,7.5rem)/.86 'Anton',sans-serif;text-transform:uppercase;">Fé pra andar,<br>método pra chegar.</p>
+      <p style="margin:0 0 clamp(56px,7vw,104px);font:italic 500 clamp(1.4rem,3vw,2.3rem)/1.1 'Archivo';color:#7C0017;">Qual é a sua vaquinha?</p>
+
+      <div style="border-top:2px solid rgba(26,28,30,.24);padding-top:clamp(24px,2.8vw,36px);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font:500 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(26,28,30,.6);">
+        <span>Manual da marca · Concreto Sagrado</span>
+        <span>Mix 15 / 15 / 70</span>
+        <span>Nº 02 · Jul 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <!--INSERT-->
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;postVariant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Vaquinha&quot;,&quot;Fé&quot;,&quot;Método&quot;],&quot;default&quot;:&quot;Vaquinha&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Peça em destaque&quot;},&quot;gridMarks&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sistema visual&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const v = this.props.postVariant || 'Vaquinha';
+    return {
+      gridMarks: this.props.gridMarks ?? true,
+      isVaquinha: v === 'Vaquinha',
+      isFe: v === 'Fé',
+      isMetodo: v === 'Método',
+    };
+  }
+}
+</script>
+<script>
+(async () => {
+  if (!document.title || !document.title.trim()) document.title = "Marca Valter Cantanhede - Concreto Sagrado";
+  // Prepend so page-supplied @page / break rules (deck-stage's margin:0,
+  // author CSS) keep source-order precedence over the baseline.
+  const baseCss = document.createElement('style');
+  baseCss.textContent = "@media print {\n  figure, table { break-inside: avoid; }\n  *, *::before, *::after {\n    print-color-adjust: exact; -webkit-print-color-adjust: exact;\n    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;\n    animation-delay: -99s !important; animation-duration: .001s !important;\n    animation-iteration-count: 1 !important; animation-fill-mode: both !important;\n    animation-play-state: running !important; transition-duration: 0s !important;\n  }\n}";
+  document.head.prepend(baseCss);
+  if (document.readyState === 'loading') {
+    await new Promise((r) => document.addEventListener('DOMContentLoaded', r, { once: true }));
+  }
+  let ds = document.querySelector('deck-stage');
+  // whenDefined never resolves when nothing registers the element, so only
+  // await it when a <deck-stage> tag exists (and race a timeout regardless).
+  if (ds && !customElements.get('deck-stage')) {
+    try {
+      await Promise.race([
+        customElements.whenDefined('deck-stage'),
+        new Promise((r) => setTimeout(r, 3000)),
+      ]);
+    } catch (e) {}
+    ds = document.querySelector('deck-stage');
+  }
+  // dc-runtime assigns window.DCLogic at init and mounts into #dc-root on
+  // DOMContentLoaded; settle on that subtree so React has rendered before
+  // print(). Non-DC pages fall through to weighing body.
+  const isDc = !ds && 'DCLogic' in window;
+  const settleRoot = ds || (isDc ? document.getElementById('dc-root') : null) || document.body;
+  if (settleRoot) {
+    // Weigh only content children — skip script/style/template so inline
+    // Babel/CSS doesn't register as stable "content" before the framework
+    // has mounted anything.
+    const MEDIA = 'img,svg,canvas,video,picture,iframe,embed,object';
+    const weigh = () => {
+      let text = 0, media = 0;
+      for (const c of settleRoot.children) {
+        const t = c.tagName;
+        if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+        text += (c.textContent || '').trim().length;
+        media += c.querySelectorAll(MEDIA).length + (c.matches(MEDIA) ? 1 : 0);
+      }
+      return text + media * 100;
+    };
+    // "Non-zero and stable" alone is not sufficient to mean rendered: generic
+    // body can carry a static shell while async main content is pending, and
+    // #dc-root can carry the root DC's static text while child refs are still
+    // .sc-placeholder boxes. Gate generic on readyState 'complete', and never
+    // accept stability while a dc-runtime placeholder is present.
+    const isGeneric = settleRoot === document.body;
+    const deadline = Date.now() + 15000;
+    let last = -1, stable = 0;
+    while (Date.now() < deadline) {
+      const n = weigh();
+      const ready =
+        (!isGeneric || document.readyState === 'complete') &&
+        !settleRoot.querySelector('.sc-placeholder');
+      if (n > 0 && n === last && ready) { if (++stable >= 2) break; } else { stable = 0; }
+      last = n;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  // Project support.js may predate runtime default-seeding; push via bridge.
+  if (isDc && window.__dcSetProps && window.__dcRootName) {
+    try {
+      const dpEl = document.querySelector('script[data-dc-script]');
+      const meta = JSON.parse((dpEl && dpEl.getAttribute('data-props')) || '{}');
+      const bag = {};
+      for (const k in meta)
+        if (k[0] !== '$' && meta[k] && meta[k].default !== undefined)
+          bag[k] = meta[k].default;
+      if (Object.keys(bag).length) {
+        window.__dcSetProps(window.__dcRootName(), bag);
+        await new Promise((r) => setTimeout(r, 50));
+      }
+    } catch (e) {}
+  }
+  // Reveal content gated on scroll or visibility before printing. Lazy <img>,
+  // IntersectionObserver fade-ins, and collapsed <details> don't render while
+  // off-screen, so a long page would print with them blank or closed. Open
+  // every <details>, force native-lazy images eager, and scroll the document
+  // through its full height to trip lazy-load + IO; then wait (bounded) for the
+  // newly-triggered images. Inert for deck-stage (slides aren't scroll-gated).
+  try {
+    for (const d of document.querySelectorAll('details')) d.open = true;
+    for (const img of document.querySelectorAll('img[loading="lazy"]'))
+      img.loading = 'eager';
+    const scroller = document.scrollingElement || document.documentElement;
+    const full = Math.max(scroller.scrollHeight, document.body.scrollHeight);
+    const step = window.innerHeight || 800;
+    for (let y = 0; y <= full; y += step) {
+      window.scrollTo(0, y);
+      await new Promise((r) => requestAnimationFrame(r));
+    }
+    window.scrollTo(0, 0);
+    await Promise.race([
+      Promise.all(
+        [...document.images].map((img) =>
+          img.complete
+            ? null
+            : new Promise((res) => {
+                img.addEventListener('load', res, { once: true });
+                img.addEventListener('error', res, { once: true });
+              })
+        )
+      ),
+      new Promise((r) => setTimeout(r, 4000)),
+    ]);
+  } catch (e) {}
+  try { await document.fonts.ready; } catch (e) {}
+  // Jump every animation to its end state so print() never captures a slide
+  // mid-entrance. Ordering matters: the 0s-transition style must be live
+  // BEFORE data-deck-active is set so attribute-keyed transitions don't
+  // start a (now-0s) run from the pre-active base.
+  const st = document.createElement('style');
+  st.textContent = '*,*::before,*::after{animation-delay:-99s !important;animation-duration:.001s !important;animation-iteration-count:1 !important;animation-fill-mode:both !important;animation-play-state:running !important;transition-duration:0s !important}';
+  document.head.appendChild(st);
+  for (const d of document.querySelectorAll('deck-stage')) {
+    for (const c of d.children) {
+      const t = c.tagName;
+      if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+      c.setAttribute('data-deck-active', '');
+    }
+  }
+  // Re-append deck-stage's @page last so no author @page can add a margin and
+  // spill each full-bleed slide onto two sheets. Backstop for old copies.
+  if (ds) {
+    let pg = document.getElementById('deck-stage-print-page');
+    if (!pg) {
+      pg = document.createElement('style');
+      pg.textContent = '@page{size:' + (+ds.getAttribute('width') || 1920) +
+        'px ' + (+ds.getAttribute('height') || 1080) + 'px;margin:0}';
+    }
+    document.body.appendChild(pg);
+  }
+  try {
+    const sweep = () => {
+      for (const a of document.getAnimations()) {
+        try { a.finish(); } catch (e) {
+          try { a.currentTime = (a.effect && a.effect.getComputedTiming().duration) || 0; a.pause(); } catch (e2) {}
+        }
+      }
+    };
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+    sweep();
+    await new Promise((r) => requestAnimationFrame(r));
+  } catch (e) {}
+  // Size the PDF page to the rendered design unless the file opted into
+  // standard paper via @page{size:letter|A4|…}. Decks own their own @page.
+  // Wrappers (body, …) lose padding+margin so the frame sits at (0,0); the
+  // frame itself loses only margin — its padding is INSIDE the measured
+  // rect and must stay, or content shifts and leaves a gap at bottom/right.
+  var __m = null;
+  try { __m = (() => {
+  var STAMP = true;
+  var docEl = document.documentElement;
+  var doc = { width: docEl.scrollWidth, height: docEl.scrollHeight };
+
+  var ds = document.querySelector('deck-stage');
+  if (ds) {
+    var dw = Number(ds.getAttribute('width')) || 1920;
+    var dh = Number(ds.getAttribute('height')) || 1080;
+    var n = typeof ds.length === 'number' ? ds.length : ds.children.length;
+    var idx = typeof ds.index === 'number' ? ds.index : 0;
+    var frames = [];
+    for (var i = 0; i < n; i++) frames.push({ left: 0, top: 0, width: dw, height: dh });
+    return { kind: 'deck', source: 'declared', doc: doc, frames: frames,
+      authored: frames.map(function(){return{width:true,height:true}}),
+      deck: { width: dw, height: dh, slideCount: n, index: idx },
+      signals: { paperPage: false, pxPage: false } };
+  }
+
+  // Declared kind: a doc-page tag names the kind outright, so no signal
+  // heuristics run (like the deck branch above, signals report false —
+  // they describe inferred classifications only). The tag alone is not
+  // trusted: the element must have upgraded (shadowRoot present), so a
+  // leftover tag whose script was deleted falls through to the heuristics
+  // that handle plain markup.
+  var stageSx = window.scrollX || 0, stageSy = window.scrollY || 0;
+  var dp = document.querySelector('doc-page');
+  if (dp && dp.shadowRoot) {
+    // Crop to the sheet, not the host — the desk around it is screen-only
+    // chrome that must not land in PNG exports.
+    var sheet = dp.shadowRoot.querySelector('.sheet');
+    var sr = (sheet || dp).getBoundingClientRect();
+    return { kind: 'paper-doc', source: 'declared', doc: doc,
+      frames: [{ left: sr.left + stageSx, top: sr.top + stageSy,
+        width: sr.width, height: sr.height }],
+      authored: [{ width: false, height: false }],
+      signals: { paperPage: false, pxPage: false } };
+  }
+  var paperPage = false, pxPage = false;
+  var eachRule = function (fn) {
+    for (var s = 0; s < document.styleSheets.length; s++) {
+      var rs; try { rs = document.styleSheets[s].cssRules; } catch (e) { continue; }
+      for (var r = 0; r < rs.length; r++) {
+        fn(rs[r]);
+        if (rs[r].cssRules) for (var n = 0; n < rs[r].cssRules.length; n++) fn(rs[r].cssRules[n]);
+      }
+    }
+  };
+  eachRule(function (r) {
+    if (r.type !== 6) return;
+    var m = /\bsize\s*:\s*([^;}]+)/i.exec(r.cssText || '');
+    if (!m) return;
+    if (/\b(letter|a[3-5]|legal|ledger)\b/i.test(m[1])) paperPage = true;
+    if (/\d+(?:\.\d+)?px\b/i.test(m[1])) pxPage = true;
+  });
+  var signals = { paperPage: paperPage, pxPage: pxPage };
+
+  var pxVal = function (v) {
+    var m = /^(\d+(?:\.\d+)?)px$/.exec(v || ''); return m ? +m[1] : 0;
+  };
+  var authoredPx = function (el, prop) {
+    if (pxVal(el.style[prop])) return true;
+    var attr = el.getAttribute(prop);
+    if (attr && /^\d+$/.test(attr)) return true;
+    var hit = false;
+    eachRule(function (r) {
+      if (hit || r.type !== 1 || !r.style) return;
+      try { if (el.matches(r.selectorText) && pxVal(r.style[prop])) hit = true; } catch (e) {}
+    });
+    return hit;
+  };
+
+  var el = document.body, rootPxW = false;
+  for (;;) {
+    var kids = [];
+    for (var c = 0; c < el.children.length; c++) {
+      var t = el.children[c].tagName;
+      if (t !== 'SCRIPT' && t !== 'STYLE' && t !== 'TEMPLATE') kids.push(el.children[c]);
+    }
+    if (kids.length !== 1 || !(kids[0] instanceof HTMLElement)) break;
+    if (STAMP) el.setAttribute('data-om-frame-wrap', '');
+    el = kids[0];
+    rootPxW = authoredPx(el, 'width');
+    if (rootPxW) break;
+  }
+  if (!rootPxW) rootPxW = authoredPx(el, 'width');
+
+  // @page{size:letter} alone is a flowing doc; with a px-width root it's a
+  // fixed sheet pretending to be paper — fall through and size to render.
+  if (paperPage && !rootPxW) {
+    return { kind: 'paper-doc', source: 'inferred', doc: doc, signals: signals,
+      frames: [{ left: 0, top: 0, width: doc.width, height: doc.height }],
+      authored: [{ width: false, height: false }] };
+  }
+
+  var sx = window.scrollX || 0, sy = window.scrollY || 0;
+  var rectOf = function (e) {
+    var r = e.getBoundingClientRect();
+    var oy; try { oy = getComputedStyle(e).overflowY; } catch (err) {}
+    var h = oy === 'visible' ? Math.max(r.height, e.scrollHeight || 0) : r.height;
+    return { left: r.left + sx, top: r.top + sy, width: r.width, height: h };
+  };
+
+  // Multi-frame: ≥2 visible non-fixed children, each with authored px width
+  // AND height, all within ±2px of each other. Off unless the page opts in
+  // via data-om-multi-frame on the stop element — guards against card grids
+  // and pricing tables that match the geometry but aren't separate canvases.
+  if (el.hasAttribute('data-om-multi-frame')) {
+    var cands = [];
+    for (var k = 0; k < el.children.length; k++) {
+      var ch = el.children[k];
+      var cs; try { cs = getComputedStyle(ch); } catch (e) { continue; }
+      if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue;
+      var rc = rectOf(ch);
+      if (rc.width < 2 || rc.height < 2) continue;
+      if (!authoredPx(ch, 'width') || !authoredPx(ch, 'height')) continue;
+      cands.push(rc);
+    }
+    if (cands.length >= 2) {
+      var w0 = cands[0].width, h0 = cands[0].height, ok = true;
+      for (var q = 1; q < cands.length; q++)
+        if (Math.abs(cands[q].width - w0) > 2 || Math.abs(cands[q].height - h0) > 2) ok = false;
+      if (ok) return { kind: 'multi-frame', source: 'inferred', doc: doc, signals: signals,
+        frames: cands, authored: cands.map(function(){return{width:true,height:true}}) };
+    }
+  }
+
+  if (STAMP) el.setAttribute('data-om-frame', '');
+  return { kind: 'single-canvas', source: 'inferred', doc: doc, signals: signals,
+    frames: [rectOf(el)],
+    authored: [{ width: rootPxW, height: authoredPx(el, 'height') }] };
+})(); } catch (e) {}
+  var frame = null;
+  if (__m && __m.kind === 'single-canvas') {
+    var f = __m.frames && __m.frames[0];
+    if (f && f.width >= 200 && f.height >= 200) {
+      frame = f;
+      var fst = document.createElement('style');
+      fst.textContent = '@media print{@page{size:' + Math.ceil(f.width) + 'px ' +
+        Math.ceil(f.height) + 'px;margin:0}' +
+        'html,body,[data-om-frame-wrap]{padding:0!important;margin:0!important;background:none!important}' +
+        '[data-om-frame]{margin:0!important}}';
+      document.body.appendChild(fst);
+    }
+  }
+  // Relax break-inside on oversized elements. An element taller than a
+  // printable page can't honor break-inside: avoid — browsers either overflow
+  // it or push it whole to the next page, leaving a blank gap, then break it
+  // anyway at an arbitrary point. After the final layout (content revealed,
+  // animations jumped), find elements taller than a page that still compute
+  // break-inside: avoid and reset them to auto, so the browser breaks them at
+  // their children's boundaries instead (children keep their own avoid). PAGE_PX
+  // is a conservative portrait estimate at 96 CSS px/in — Letter/A4 usable
+  // height minus our 0.5in margins — so only clearly-oversized elements are
+  // touched and under-page elements still stay whole. Skipped for decks (slides
+  // are sized to the page) and for fixed-size canvases (frame set, or an author
+  // px-based @page) — runs as before for flowing docs on letter/A4.
+  try {
+    if (!ds && !frame && !(__m && __m.signals && __m.signals.pxPage)) {
+      const PAGE_PX = 1024;
+      // Our print defaults add a real @page margin only when the source has
+      // no @page of its own; computed style can't tell us (it reports screen
+      // media), so read the injected rule directly.
+      const defaults = document.querySelector('style[data-omelette-print-defaults]');
+      const pageInset = /@page\s*\{[^}]*margin/.test(defaults ? defaults.textContent || '' : '');
+      const SEL = 'section,article,figure,table,pre,blockquote,[class~="card" i],[class~="page" i],[class~="sheet" i]';
+      for (const el of document.body.querySelectorAll(SEL)) {
+        if (el instanceof HTMLElement && el.offsetHeight > PAGE_PX) {
+          el.setAttribute('data-om-oversized', '');
+          // Fake-paged docs simulate sheets with over-tall break-after:page
+          // boxes; honoring the break spills half-blank pages and ends a
+          // colored box mid-sheet. Flow them, and (only when we own the page
+          // inset) drop the redundant padding/background via the rule below.
+          const cs = getComputedStyle(el);
+          if (cs.breakAfter === 'page' || cs.pageBreakAfter === 'always') {
+            el.setAttribute('data-om-fakepage', '');
+          }
+        }
+      }
+      const ost = document.createElement('style');
+      ost.textContent = '@media print{' +
+        '[data-om-oversized]{break-inside:auto !important;page-break-inside:auto !important}' +
+        '[data-om-fakepage]{break-after:auto !important;page-break-after:auto !important}' +
+        (pageInset ? '[data-om-fakepage]{padding:0 !important;background:none !important}' : '') +
+        '}';
+      document.head.appendChild(ost);
+    }
+  } catch (e) {}
+  // macOS Preview renders Skia-PDF Luminosity soft-masks as opaque grey boxes;
+  // swap the CSS that triggers them for Preview-safe forms.
+  try {
+    for (const el of document.body.querySelectorAll('*')) {
+      const cs = getComputedStyle(el);
+
+      if (cs.boxShadow !== 'none' && cs.filter === 'none') {
+        const outs = [], kept = [];
+        for (const s of cs.boxShadow.split(/,(?![^(]*[)])/)) {
+          const t = s.trim();
+          const m = t.match(/^(rgba?[(][^)]+[)]) (-?[0-9.]+px) (-?[0-9.]+px) ([0-9.]+px) -?[0-9.]+px$/);
+          if (m && parseFloat(m[4]) > 0) outs.push('drop-shadow(' + m[2] + ' ' + m[3] + ' ' + m[4] + ' ' + m[1] + ')');
+          else kept.push(t);
+        }
+        if (outs.length) {
+          el.style.setProperty('filter', outs.join(' '), 'important');
+          el.style.setProperty('box-shadow', kept.join(', ') || 'none', 'important');
+        }
+      }
+
+      const mask = cs.maskImage && cs.maskImage !== 'none' ? cs.maskImage : cs.webkitMaskImage;
+      if (mask && mask !== 'none' && cs.filter === 'none') el.style.setProperty('filter', 'opacity(1)', 'important');
+    }
+  } catch (e) {}
+  setTimeout(() => { try { window.print(); } catch (e) {} }, 200);
+})();
+</script>
+</body>
+</html>
